@@ -1,0 +1,11 @@
+{
+  "model": "mlp",
+  "split": "test",
+  "n_samples": 105,
+  "accuracy": 0.7333333333333333,
+  "macro_f1": 0.6485727696134936,
+  "top3_accuracy": 0.9714285714285714,
+  "n_params": 296461,
+  "latency_ms": 0.4651800007559359,
+  "best_epoch": 45
+}

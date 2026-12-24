@@ -1,0 +1,11 @@
+{
+  "model": "lstm",
+  "split": "test",
+  "n_samples": 105,
+  "accuracy": 0.9047619047619048,
+  "macro_f1": 0.8772211448682037,
+  "top3_accuracy": 0.9904761904761905,
+  "n_params": 770701,
+  "latency_ms": 1.402735998854041,
+  "best_epoch": 72
+}

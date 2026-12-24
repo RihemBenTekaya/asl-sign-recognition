@@ -1,0 +1,29 @@
+fichier,signeur,reel,predit,confiance
+asl_P14\drink\v_9140450917748142-DRINK.npy,asl_P14,drink,eat,0.465
+asl_P14\nothing\v_3909797883572217-BAT 1.npy,asl_P14,nothing,help,0.452
+asl_P14\yes\v_38970444942928073-YES.npy,asl_P14,yes,no,0.673
+asl_P33\hello\v_8841964348021558-HELLO.npy,asl_P33,hello,nothing,0.414
+asl_P33\me\v_8334054758517455-ME.npy,asl_P33,me,sorry,0.409
+asl_P33\more\v_7455948118093856-MORE.npy,asl_P33,more,nothing,0.282
+asl_P33\yes\v_050364485120873326-YES.npy,asl_P33,yes,no,0.576
+asl_P40\eat\v_5237431195885818-EAT.npy,asl_P40,eat,thank_you,0.641
+asl_P40\sorry\v_7256673521593155-SORRY.npy,asl_P40,sorry,me,0.589
+asl_P40\thank_you\v_7535449770372906-THANK YOU.npy,asl_P40,thank_you,help,0.389
+asl_P40\yes\v_1555998439795525-YES.npy,asl_P40,yes,no,0.561
+asl_P40\you\v_7590157290604365-YOU.npy,asl_P40,you,no,0.677
+asl_P6\nothing\v_3274740662062505-TRIANGLE.npy,asl_P6,nothing,drink,0.362
+asl_P6\nothing\v_6762488178921731-COME HERE.npy,asl_P6,nothing,eat,0.408
+asl_P6\nothing\v_7014946316095072-DRESSER.npy,asl_P6,nothing,help,0.833
+asl_P6\sorry\v_5157432639091493-SORRY.npy,asl_P6,sorry,me,0.522
+asl_P6\sorry\v_5199425437483545-SORRY.npy,asl_P6,sorry,me,0.501
+asl_P6\yes\v_09905526235759088-YES.npy,asl_P6,yes,no,0.608
+asl_P7\drink\v_9694895312894787-DRINK.npy,asl_P7,drink,no,0.489
+asl_P7\sorry\v_62778761952392-SORRY.npy,asl_P7,sorry,help,0.428
+asl_P9\drink\v_40358209943047574-DRINK.npy,asl_P9,drink,no,0.366
+asl_P9\hello\v_5018242902938022-HELLO.npy,asl_P9,hello,drink,0.486
+asl_P9\hello\v_7472491282176557-HELLO.npy,asl_P9,hello,nothing,0.582
+asl_P9\no\v_5328649685588343-NO.npy,asl_P9,no,nothing,0.297
+asl_P9\please\v_8166852609962443-PLEASE.npy,asl_P9,please,me,0.216
+asl_P9\sorry\v_7585555932220547-SORRY.npy,asl_P9,sorry,me,0.510
+asl_P9\yes\v_7199652013477922-YES.npy,asl_P9,yes,no,0.617
+asl_P9\you\v_548210838440605-YOU.npy,asl_P9,you,eat,0.570

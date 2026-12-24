@@ -1,0 +1,7 @@
+fichier,signeur,reel,predit,confiance
+asl_P33\me\v_8334054758517455-ME.npy,asl_P33,me,sorry,0.978
+asl_P40\you\v_7590157290604365-YOU.npy,asl_P40,you,yes,0.869
+asl_P6\me\v_5400816124395869-ME.npy,asl_P6,me,sorry,0.523
+asl_P6\nothing\v_6762488178921731-COME HERE.npy,asl_P6,nothing,eat,0.355
+asl_P6\nothing\v_7014946316095072-DRESSER.npy,asl_P6,nothing,help,0.518
+asl_P9\me\v_11091344459201657-ME.npy,asl_P9,me,nothing,0.604

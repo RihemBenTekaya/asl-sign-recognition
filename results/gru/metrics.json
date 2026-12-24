@@ -1,0 +1,11 @@
+{
+  "model": "gru",
+  "split": "test",
+  "n_samples": 105,
+  "accuracy": 0.9047619047619048,
+  "macro_f1": 0.8788178653850296,
+  "top3_accuracy": 0.9904761904761905,
+  "n_params": 605837,
+  "latency_ms": 4.829879999160767,
+  "best_epoch": 58
+}

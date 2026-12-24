@@ -1,0 +1,19 @@
+# Guide des signes affiché dans les applications (touche h dans live_app).
+# Une description courte par glose : modifiable librement.
+# À vérifier sur un dictionnaire vidéo ASL (Lifeprint, Handspeak).
+
+conseil: "Commencez et finissez chaque signe mains baissées"
+
+signes:
+  hello: "Main plate au front, salut vers l'extérieur"
+  thank_you: "Bout des doigts au menton, la main part vers l'avant"
+  please: "Main plate sur la poitrine, petits cercles"
+  "yes": "Poing fermé qui hoche (flexion du poignet)"
+  "no": "Index et majeur se referment sur le pouce"
+  help: "Poing pouce levé posé sur l'autre paume, les deux montent"
+  sorry: "Poing fermé qui tourne en cercle sur la poitrine"
+  eat: "Doigts réunis qui tapotent la bouche"
+  drink: "Main en C portée à la bouche, comme un verre"
+  more: "Bouts des doigts des deux mains qui se touchent deux fois"
+  me: "Index pointé vers sa propre poitrine"
+  you: "Index pointé vers la personne en face"

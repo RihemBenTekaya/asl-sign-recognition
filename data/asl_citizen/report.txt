@@ -1,0 +1,19 @@
+Archive : https://download.microsoft.com/download/b/8/8/b88c0bae-e6c1-43e1-8726-98cf5af36ca4/ASL_Citizen.zip
+Vidéos annotées : 83,399 | gloses : 2,731
+
+[OK ] hello      <- HELLO                       32 vidéos,  29 signeurs
+[OK ] thank_you  <- THANKYOU                    31 vidéos,  30 signeurs
+[OK ] please     <- PLEASE                      31 vidéos,  29 signeurs
+[OK ] yes        <- YES                         30 vidéos,  26 signeurs
+[OK ] no         <- NO                          30 vidéos,  30 signeurs
+[OK ] help       <- HELP                        31 vidéos,  27 signeurs
+[OK ] sorry      <- SORRY                       30 vidéos,  28 signeurs
+[OK ] eat        <- EAT1                        39 vidéos,  29 signeurs
+         autres variantes disponibles : EAT2
+[OK ] drink      <- DRINK1                      31 vidéos,  29 signeurs
+         autres variantes disponibles : DRINK2
+[OK ] more       <- MORE                        31 vidéos,  30 signeurs
+[OK ] me         <- ME                          31 vidéos,  28 signeurs
+[OK ] you        <- YOU                         31 vidéos,  30 signeurs
+
+Pour forcer une glose : --map signe=GLOSE   (ex. --map me=I)

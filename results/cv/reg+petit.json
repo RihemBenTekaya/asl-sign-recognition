@@ -1,0 +1,127 @@
+{
+  "tag": "reg+petit",
+  "model": "transformer",
+  "overrides": [
+    "training.dropout=0.5",
+    "training.weight_decay=0.05",
+    "training.hidden=64"
+  ],
+  "folds": [
+    {
+      "fold": 0,
+      "test_signers": [
+        "asl_P12",
+        "asl_P17",
+        "asl_P18",
+        "asl_P21",
+        "asl_P23",
+        "asl_P24",
+        "asl_P31",
+        "asl_P43",
+        "asl_P6"
+      ],
+      "n_test": 116,
+      "test_acc": 0.9482758620689655,
+      "test_f1": 0.9534283248057845,
+      "train_acc": 1.0,
+      "gap": 0.051724137931034475,
+      "best_epoch": 58
+    },
+    {
+      "fold": 1,
+      "test_signers": [
+        "asl_P1",
+        "asl_P20",
+        "asl_P26",
+        "asl_P35",
+        "asl_P36",
+        "asl_P37",
+        "asl_P38",
+        "asl_P4",
+        "asl_P40",
+        "asl_P42"
+      ],
+      "n_test": 116,
+      "test_acc": 0.9224137931034483,
+      "test_f1": 0.9272165437028708,
+      "train_acc": 1.0,
+      "gap": 0.07758620689655171,
+      "best_epoch": 38
+    },
+    {
+      "fold": 2,
+      "test_signers": [
+        "asl_P10",
+        "asl_P22",
+        "asl_P27",
+        "asl_P34",
+        "asl_P49",
+        "asl_P50",
+        "asl_P51",
+        "asl_P7",
+        "asl_P8"
+      ],
+      "n_test": 116,
+      "test_acc": 0.9224137931034483,
+      "test_f1": 0.9048196147743658,
+      "train_acc": 1.0,
+      "gap": 0.07758620689655171,
+      "best_epoch": 29
+    },
+    {
+      "fold": 3,
+      "test_signers": [
+        "asl_P11",
+        "asl_P16",
+        "asl_P2",
+        "asl_P33",
+        "asl_P39",
+        "asl_P41",
+        "asl_P52",
+        "asl_P9"
+      ],
+      "n_test": 115,
+      "test_acc": 0.9043478260869565,
+      "test_f1": 0.8802607648761497,
+      "train_acc": 1.0,
+      "gap": 0.09565217391304348,
+      "best_epoch": 41
+    },
+    {
+      "fold": 4,
+      "test_signers": [
+        "asl_P14",
+        "asl_P15",
+        "asl_P29",
+        "asl_P30",
+        "asl_P46",
+        "asl_P47",
+        "asl_P48",
+        "asl_P5"
+      ],
+      "n_test": 115,
+      "test_acc": 0.9217391304347826,
+      "test_f1": 0.924412224952036,
+      "train_acc": 1.0,
+      "gap": 0.07826086956521738,
+      "best_epoch": 69
+    }
+  ],
+  "test_acc": [
+    0.9238380809595202,
+    0.014039501170980821
+  ],
+  "test_f1": [
+    0.9180274946222415,
+    0.02440981830274335
+  ],
+  "train_acc": [
+    1.0,
+    0.0
+  ],
+  "gap": [
+    0.07616191904047975,
+    0.014039501170980821
+  ],
+  "minutes": 2.9199271241823834
+}

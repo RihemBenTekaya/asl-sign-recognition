@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+# modèles MediaPipe téléchargés automatiquement
+models/mediapipe/
+# vidéos brutes (droit à l'image) : ne pas pousser sur GitHub
+data/videos/**/*.mp4
+data/videos/**/*.mov
+data/raw/**/*.mp4
+data/test_videos/**/*.mp4
+data/test_videos/**/*.mov
+results/video_eval/*.mp4
+# fichiers générés
+.pytest_cache/
+*.egg-info/
+*.part
+# vidéos de démonstration (à mettre sur Drive / YouTube, pas sur GitHub)
+/*.mp4

@@ -1,0 +1,38 @@
+{
+  "hello": [
+    "HELLO"
+  ],
+  "thank_you": [
+    "THANKYOU"
+  ],
+  "please": [
+    "PLEASE"
+  ],
+  "yes": [
+    "YES"
+  ],
+  "no": [
+    "NO"
+  ],
+  "help": [
+    "HELP"
+  ],
+  "sorry": [
+    "SORRY"
+  ],
+  "eat": [
+    "EAT1"
+  ],
+  "drink": [
+    "DRINK1"
+  ],
+  "more": [
+    "MORE"
+  ],
+  "me": [
+    "ME"
+  ],
+  "you": [
+    "YOU"
+  ]
+}

@@ -1,0 +1,579 @@
+fichier,signeur,signe,taux_mains,taux_corps,mouvement
+asl_P1\thank_you\v_6508465822424006-THANK YOU.npy,asl_P1,thank_you,0.87,1.00,1.47
+asl_P10\nothing\v_5401484014550961-LEAVE ALONE.npy,asl_P10,nothing,0.37,1.00,2.73
+asl_P10\thank_you\v_8487114823108493-THANK YOU.npy,asl_P10,thank_you,0.87,1.00,1.07
+asl_P11\drink\v_980212048263337-DRINK.npy,asl_P11,drink,0.87,1.00,2.10
+asl_P11\eat\v_7327271470470507-EAT.npy,asl_P11,eat,0.73,1.00,1.49
+asl_P11\hello\v_6448349493816601-HELLO.npy,asl_P11,hello,0.80,1.00,2.74
+asl_P11\help\v_8646796456836814-HELP.npy,asl_P11,help,0.87,1.00,2.33
+asl_P11\me\v_2576140497310784-ME.npy,asl_P11,me,0.73,1.00,1.82
+asl_P11\more\v_05959007956304285-MORE.npy,asl_P11,more,0.80,1.00,2.42
+asl_P11\no\v_6901051427765104-NO.npy,asl_P11,no,0.50,1.00,3.65
+asl_P11\nothing\v_04233500785074873-GRANDPARENTS.npy,asl_P11,nothing,0.27,1.00,1.71
+asl_P11\nothing\v_10586274190637979-TURBAN.npy,asl_P11,nothing,0.23,1.00,8.16
+asl_P11\nothing\v_19087519621873716-MESS.npy,asl_P11,nothing,0.33,1.00,3.68
+asl_P11\nothing\v_4772159982398916-ORANGE.npy,asl_P11,nothing,0.30,1.00,1.94
+asl_P11\nothing\v_5983172264240986-CAMCORDER.npy,asl_P11,nothing,0.37,1.00,2.80
+asl_P11\nothing\v_6456716537968419-CAN 2.npy,asl_P11,nothing,0.37,1.00,3.34
+asl_P11\nothing\v_646728958001183-ADVERTISE.npy,asl_P11,nothing,0.40,1.00,2.59
+asl_P11\nothing\v_7858747637168522-IDENTITY.npy,asl_P11,nothing,0.33,1.00,2.89
+asl_P11\please\v_43778843855311433-PLEASE.npy,asl_P11,please,0.87,1.00,2.41
+asl_P11\sorry\v_6284344362350516-SORRY.npy,asl_P11,sorry,0.87,1.00,1.78
+asl_P11\thank_you\v_034197610787212396-THANK YOU.npy,asl_P11,thank_you,0.80,1.00,2.34
+asl_P11\yes\v_15498675309554577-YES.npy,asl_P11,yes,0.87,1.00,2.97
+asl_P11\you\v_6298308396800849-YOU.npy,asl_P11,you,0.80,1.00,1.52
+asl_P12\drink\v_7071450710791192-DRINK.npy,asl_P12,drink,0.87,1.00,1.14
+asl_P12\hello\v_05614933522741539-HELLO.npy,asl_P12,hello,0.87,1.00,2.21
+asl_P12\more\v_8341336597329694-MORE.npy,asl_P12,more,0.87,1.00,1.76
+asl_P12\please\v_4096147054343935-PLEASE.npy,asl_P12,please,0.87,1.00,1.54
+asl_P12\you\v_6229294436435182-YOU.npy,asl_P12,you,0.87,1.00,1.89
+asl_P14\drink\v_9140450917748142-DRINK.npy,asl_P14,drink,0.87,1.00,0.89
+asl_P14\eat\v_5847293981432022-EAT.npy,asl_P14,eat,0.80,1.00,1.22
+asl_P14\help\v_4206186890939383-HELP.npy,asl_P14,help,0.87,1.00,1.67
+asl_P14\me\v_22192344699736766-ME.npy,asl_P14,me,0.80,1.00,1.14
+asl_P14\no\v_370678413428154-NO.npy,asl_P14,no,0.87,1.00,1.13
+asl_P14\nothing\v_27832659452858133-EGG.npy,asl_P14,nothing,0.40,1.00,2.40
+asl_P14\nothing\v_3909797883572217-BAT 1.npy,asl_P14,nothing,0.50,1.00,1.30
+asl_P14\nothing\v_4007583623428199-AWKWARD.npy,asl_P14,nothing,0.40,1.00,2.95
+asl_P14\nothing\v_47214426551535427-MASCARA.npy,asl_P14,nothing,0.40,1.00,1.50
+asl_P14\please\v_5956139983741693-PLEASE.npy,asl_P14,please,0.87,1.00,1.32
+asl_P14\sorry\v_589235585874496-SORRY.npy,asl_P14,sorry,0.80,1.00,1.31
+asl_P14\thank_you\v_06476990357042611-THANK YOU.npy,asl_P14,thank_you,0.87,1.00,1.14
+asl_P14\yes\v_38970444942928073-YES.npy,asl_P14,yes,0.87,1.00,1.19
+asl_P15\drink\v_09371248383875841-DRINK.npy,asl_P15,drink,0.87,1.00,0.84
+asl_P15\eat\v_8917441625336839-EAT.npy,asl_P15,eat,0.50,1.00,1.91
+asl_P15\hello\v_7648996670040624-HELLO.npy,asl_P15,hello,0.87,1.00,2.67
+asl_P15\help\v_3347819641252294-HELP.npy,asl_P15,help,0.53,1.00,2.49
+asl_P15\me\v_16214681742267878-ME.npy,asl_P15,me,0.53,1.00,4.19
+asl_P15\me\v_5289028229164205-ME.npy,asl_P15,me,0.87,1.00,2.02
+asl_P15\more\v_23625275644196408-MORE.npy,asl_P15,more,0.87,1.00,1.71
+asl_P15\no\v_7525332129995586-NO.npy,asl_P15,no,0.87,1.00,1.21
+asl_P15\nothing\v_26287086489270384-PROMISE.npy,asl_P15,nothing,0.50,1.00,2.88
+asl_P15\nothing\v_35269827677087906-INSIDE.npy,asl_P15,nothing,0.40,1.00,3.70
+asl_P15\nothing\v_3846775692281501-IRON.npy,asl_P15,nothing,0.47,1.00,2.35
+asl_P15\nothing\v_7342369305427745-PEACOCK.npy,asl_P15,nothing,0.53,1.00,3.76
+asl_P15\nothing\v_7612855323386987-NET.npy,asl_P15,nothing,0.40,1.00,4.25
+asl_P15\nothing\v_8743084339669149-TODAY.npy,asl_P15,nothing,0.47,1.00,4.19
+asl_P15\nothing\v_8907213517854378-JELLY.npy,asl_P15,nothing,0.47,1.00,2.72
+asl_P15\nothing\v_9109544128438385-TRANSLATE.npy,asl_P15,nothing,0.50,1.00,1.49
+asl_P15\please\v_8449958018804076-PLEASE.npy,asl_P15,please,0.87,1.00,1.82
+asl_P15\sorry\v_258135021561094-SORRY.npy,asl_P15,sorry,0.93,1.00,1.86
+asl_P15\thank_you\v_09460259361998125-THANK YOU.npy,asl_P15,thank_you,0.77,1.00,2.54
+asl_P15\thank_you\v_936211950052861-THANK YOU.npy,asl_P15,thank_you,0.87,1.00,2.60
+asl_P15\yes\v_9605571410103191-YES.npy,asl_P15,yes,0.63,1.00,2.70
+asl_P15\you\v_4091388061019394-YOU.npy,asl_P15,you,0.87,1.00,1.73
+asl_P15\you\v_6198968659630029-YOU.npy,asl_P15,you,0.73,1.00,2.10
+asl_P16\drink\v_2597508467759426-DRINK.npy,asl_P16,drink,0.87,1.00,2.42
+asl_P16\eat\v_8083635818179542-EAT.npy,asl_P16,eat,0.87,1.00,1.78
+asl_P16\hello\v_0755679379568106-HELLO.npy,asl_P16,hello,0.87,1.00,3.34
+asl_P16\help\v_6967335705063062-HELP.npy,asl_P16,help,0.83,1.00,1.56
+asl_P16\me\v_5691724461344478-ME.npy,asl_P16,me,0.67,1.00,2.25
+asl_P16\more\v_033095312435714064-MORE.npy,asl_P16,more,0.87,1.00,2.06
+asl_P16\no\v_2140134632834978-NO.npy,asl_P16,no,0.93,1.00,1.74
+asl_P16\nothing\v_3347545440523563-SNEEZE.npy,asl_P16,nothing,0.43,1.00,2.60
+asl_P16\nothing\v_7880648025643449-STRAWBERRY 3.npy,asl_P16,nothing,0.40,1.00,1.83
+asl_P16\please\v_95072139344285-PLEASE.npy,asl_P16,please,0.87,1.00,1.88
+asl_P16\sorry\v_46389552341659956-SORRY.npy,asl_P16,sorry,0.93,1.00,2.08
+asl_P16\thank_you\v_031705941185190545-THANK YOU.npy,asl_P16,thank_you,0.87,1.00,2.04
+asl_P16\you\v_6515372118413638-YOU.npy,asl_P16,you,0.87,1.00,1.85
+asl_P17\drink\v_1184248496668674-DRINK.npy,asl_P17,drink,0.73,1.00,1.16
+asl_P17\eat\v_7769434916738955-EAT.npy,asl_P17,eat,0.87,1.00,1.54
+asl_P17\hello\v_1789715889624135-HELLO.npy,asl_P17,hello,0.87,1.00,1.59
+asl_P17\help\v_032534532433647456-HELP.npy,asl_P17,help,0.87,1.00,1.98
+asl_P17\me\v_9101168111350384-ME.npy,asl_P17,me,0.87,1.00,1.20
+asl_P17\more\v_597060949237564-MORE.npy,asl_P17,more,0.67,1.00,1.21
+asl_P17\no\v_7931075492698656-NO.npy,asl_P17,no,0.87,1.00,1.09
+asl_P17\nothing\v_36824200394785866-CORKSCREW 2.npy,asl_P17,nothing,0.43,1.00,2.67
+asl_P17\nothing\v_3786925713606528-CANCELLATION.npy,asl_P17,nothing,0.43,1.00,2.47
+asl_P17\nothing\v_42041801095735476-CANDY 2.npy,asl_P17,nothing,0.50,1.00,1.56
+asl_P17\nothing\v_4768547434529178-OVER.npy,asl_P17,nothing,0.40,1.00,1.71
+asl_P17\nothing\v_6457846199522883-SOFTBALL.npy,asl_P17,nothing,0.53,1.00,1.83
+asl_P17\please\v_9004431867747704-PLEASE.npy,asl_P17,please,0.87,1.00,1.11
+asl_P17\sorry\v_8594289353554898-SORRY.npy,asl_P17,sorry,0.93,1.00,1.54
+asl_P17\thank_you\v_4624064779710624-THANK YOU.npy,asl_P17,thank_you,0.87,1.00,1.44
+asl_P17\yes\v_9782863224987515-YES.npy,asl_P17,yes,0.87,1.00,1.25
+asl_P17\you\v_03323585576449206-YOU.npy,asl_P17,you,0.87,1.00,0.57
+asl_P18\drink\v_6657698379837473-DRINK.npy,asl_P18,drink,0.80,1.00,0.95
+asl_P18\eat\v_40193405478785693-EAT.npy,asl_P18,eat,0.40,1.00,1.19
+asl_P18\hello\v_16501735528077632-HELLO.npy,asl_P18,hello,0.73,1.00,1.38
+asl_P18\hello\v_7076961883712545-HELLO.npy,asl_P18,hello,0.83,1.00,3.05
+asl_P18\help\v_531487732428322-HELP.npy,asl_P18,help,0.87,1.00,1.68
+asl_P18\me\v_5968816675394137-ME.npy,asl_P18,me,0.33,1.00,1.17
+asl_P18\more\v_9340539684203915-MORE.npy,asl_P18,more,0.87,1.00,1.27
+asl_P18\no\v_08228267952066615-NO.npy,asl_P18,no,0.87,1.00,1.19
+asl_P18\nothing\v_12510876805337-INTERVENE.npy,asl_P18,nothing,0.37,1.00,2.37
+asl_P18\nothing\v_19815262107540743-VEGETABLE.npy,asl_P18,nothing,0.30,1.00,1.40
+asl_P18\nothing\v_4919101072051375-MOTIVATION 1.npy,asl_P18,nothing,0.40,1.00,1.39
+asl_P18\nothing\v_5035934527955661-ANALYZE.npy,asl_P18,nothing,0.43,1.00,3.25
+asl_P18\nothing\v_6019087809269037-WISH.npy,asl_P18,nothing,0.33,1.00,1.97
+asl_P18\nothing\v_6043889000277045-CURIOUS.npy,asl_P18,nothing,0.37,1.00,0.97
+asl_P18\nothing\v_7785435760771409-PRETEND.npy,asl_P18,nothing,0.20,1.00,0.67
+asl_P18\please\v_11854818371036102-PLEASE.npy,asl_P18,please,0.87,1.00,1.07
+asl_P18\sorry\v_14951164356135682-SORRY.npy,asl_P18,sorry,0.80,1.00,0.86
+asl_P18\thank_you\v_9962081495357855-THANK YOU.npy,asl_P18,thank_you,0.87,1.00,1.92
+asl_P18\yes\v_541403296602635-YES.npy,asl_P18,yes,0.87,1.00,1.09
+asl_P18\you\v_5521129539800975-YOU.npy,asl_P18,you,0.70,1.00,1.45
+asl_P2\no\v_7973429116215278-NO.npy,asl_P2,no,0.87,1.00,1.45
+asl_P2\thank_you\v_021145910536055412-THANK YOU.npy,asl_P2,thank_you,0.87,1.00,1.75
+asl_P2\you\v_677386009297865-YOU.npy,asl_P2,you,0.80,1.00,1.23
+asl_P20\help\v_07603691172028904-HELP.npy,asl_P20,help,0.87,1.00,1.30
+asl_P20\nothing\v_18680631811167525-EARS UP.npy,asl_P20,nothing,0.37,1.00,2.63
+asl_P20\sorry\v_2413023602974027-SORRY.npy,asl_P20,sorry,0.87,1.00,1.90
+asl_P21\drink\v_8038145060553852-DRINK.npy,asl_P21,drink,0.83,1.00,1.72
+asl_P21\eat\v_0392835216734122-EAT.npy,asl_P21,eat,0.87,1.00,1.18
+asl_P21\hello\v_20675411351630046-HELLO.npy,asl_P21,hello,0.87,1.00,1.31
+asl_P21\help\v_6037747479203328-HELP.npy,asl_P21,help,0.87,1.00,2.08
+asl_P21\me\v_35429744496101856-ME.npy,asl_P21,me,0.87,1.00,1.83
+asl_P21\more\v_009299695590603507-MORE.npy,asl_P21,more,0.87,1.00,1.33
+asl_P21\no\v_8323715285073319-NO.npy,asl_P21,no,0.93,1.00,1.41
+asl_P21\nothing\v_02841595218470605-GOOSEBUMPS.npy,asl_P21,nothing,0.50,1.00,2.53
+asl_P21\nothing\v_0964260052427297-LONELY.npy,asl_P21,nothing,0.57,1.00,2.42
+asl_P21\nothing\v_11949278159196242-RUN.npy,asl_P21,nothing,0.37,1.00,2.27
+asl_P21\nothing\v_2984516429954649-BLACK.npy,asl_P21,nothing,0.30,1.00,2.16
+asl_P21\nothing\v_4432632664618543-SAME 2.npy,asl_P21,nothing,0.57,1.00,2.83
+asl_P21\nothing\v_46647440094004744-STETHOSCOPE.npy,asl_P21,nothing,0.60,1.00,2.06
+asl_P21\nothing\v_7609429940717087-FIFTH.npy,asl_P21,nothing,0.53,1.00,2.31
+asl_P21\nothing\v_8471539331065514-FOREVER 2.npy,asl_P21,nothing,0.47,1.00,2.17
+asl_P21\nothing\v_9831474918482377-REALLY INTO.npy,asl_P21,nothing,0.67,1.00,2.36
+asl_P21\please\v_42961246858695024-PLEASE.npy,asl_P21,please,0.87,1.00,1.74
+asl_P21\sorry\v_15179467641851585-SORRY.npy,asl_P21,sorry,0.87,1.00,1.61
+asl_P21\thank_you\v_0006320057552187119-THANK YOU.npy,asl_P21,thank_you,0.87,1.00,1.16
+asl_P21\yes\v_9161842981344352-YES.npy,asl_P21,yes,0.87,1.00,1.41
+asl_P21\yes\v_9715589334909431-YES.npy,asl_P21,yes,0.87,1.00,1.25
+asl_P21\you\v_19643383002170656-YOU.npy,asl_P21,you,0.87,1.00,1.98
+asl_P22\drink\v_2505702369833467-DRINK.npy,asl_P22,drink,0.80,1.00,1.13
+asl_P22\eat\v_5035301373430681-EAT.npy,asl_P22,eat,0.80,1.00,1.11
+asl_P22\hello\v_5911924789322505-HELLO.npy,asl_P22,hello,0.80,1.00,3.07
+asl_P22\help\v_3982436455452034-HELP.npy,asl_P22,help,0.93,1.00,1.45
+asl_P22\me\v_4318620777117368-ME.npy,asl_P22,me,0.87,1.00,1.39
+asl_P22\more\v_6030819884347467-MORE.npy,asl_P22,more,0.87,1.00,1.17
+asl_P22\no\v_6645554412949413-NO.npy,asl_P22,no,0.80,1.00,1.29
+asl_P22\nothing\v_0020412835964394027-PIPE 2.npy,asl_P22,nothing,0.37,1.00,0.87
+asl_P22\nothing\v_30934616364625445-GUILLOTINE.npy,asl_P22,nothing,0.37,1.00,2.53
+asl_P22\nothing\v_5838385837602562-BETTER.npy,asl_P22,nothing,0.40,1.00,1.76
+asl_P22\nothing\v_6483965540246661-PIN ON.npy,asl_P22,nothing,0.77,1.00,1.06
+asl_P22\nothing\v_8257901874973546-SCAR MEMORY.npy,asl_P22,nothing,0.43,1.00,1.73
+asl_P22\nothing\v_8827406048617825-SODA.npy,asl_P22,nothing,0.60,1.00,2.85
+asl_P22\nothing\v_8850737722065851-SON.npy,asl_P22,nothing,0.47,1.00,3.68
+asl_P22\nothing\v_9911537955240841-OFFHAND.npy,asl_P22,nothing,0.50,1.00,1.99
+asl_P22\please\v_7328260605453549-PLEASE.npy,asl_P22,please,0.60,1.00,2.21
+asl_P22\sorry\v_010369524824967558-SORRY.npy,asl_P22,sorry,0.87,1.00,1.38
+asl_P22\thank_you\v_16270426237316316-THANK YOU.npy,asl_P22,thank_you,0.73,1.00,1.19
+asl_P22\yes\v_05574938180658928-YES.npy,asl_P22,yes,0.83,1.00,1.14
+asl_P22\you\v_7900211756909432-YOU.npy,asl_P22,you,0.80,1.00,1.32
+asl_P23\no\v_5309657970849855-NO.npy,asl_P23,no,0.67,1.00,2.07
+asl_P23\nothing\v_6874791203026538-DINNER 2.npy,asl_P23,nothing,0.43,1.00,2.13
+asl_P24\nothing\v_5486191746004727-BOYFRIEND.npy,asl_P24,nothing,0.33,1.00,2.36
+asl_P24\yes\v_9009854854743657-YES.npy,asl_P24,yes,0.87,1.00,1.63
+asl_P26\drink\v_37918472044314444-DRINK.npy,asl_P26,drink,0.80,1.00,1.43
+asl_P26\eat\v_8779902440064791-EAT.npy,asl_P26,eat,0.87,1.00,1.87
+asl_P26\hello\v_020030442376253177-HELLO.npy,asl_P26,hello,0.87,1.00,1.43
+asl_P26\help\v_4382571867616978-HELP.npy,asl_P26,help,0.87,1.00,2.95
+asl_P26\help\v_8218136220855874-HELP.npy,asl_P26,help,0.87,1.00,2.13
+asl_P26\me\v_03554605558492718-ME.npy,asl_P26,me,0.70,1.00,1.60
+asl_P26\me\v_34076966817997323-ME.npy,asl_P26,me,0.67,1.00,1.77
+asl_P26\more\v_17984011488050022-MORE.npy,asl_P26,more,0.87,1.00,1.99
+asl_P26\no\v_8079226457278508-NO.npy,asl_P26,no,0.87,1.00,1.94
+asl_P26\nothing\v_1166149659563962-VOLLEYBALL.npy,asl_P26,nothing,0.50,1.00,3.36
+asl_P26\nothing\v_20224444655770402-HUSBAND.npy,asl_P26,nothing,0.43,1.00,2.21
+asl_P26\nothing\v_2287511792444763-SING.npy,asl_P26,nothing,0.50,1.00,1.52
+asl_P26\nothing\v_4738071402360662-HIPPO 2.npy,asl_P26,nothing,0.50,1.00,1.26
+asl_P26\nothing\v_5748120066998559-PEEL 1.npy,asl_P26,nothing,0.63,1.00,2.34
+asl_P26\nothing\v_6676843844602756-ROBOT.npy,asl_P26,nothing,0.30,1.00,2.94
+asl_P26\nothing\v_9871136820553079-SPLASH-CA.npy,asl_P26,nothing,0.43,1.00,3.05
+asl_P26\please\v_05859480723249688-PLEASE.npy,asl_P26,please,0.87,1.00,1.10
+asl_P26\sorry\v_9220637121525757-SORRY.npy,asl_P26,sorry,0.93,1.00,0.96
+asl_P26\thank_you\v_7976564165646398-THANK YOU.npy,asl_P26,thank_you,0.87,1.00,1.75
+asl_P26\yes\v_8977694836593926-YES.npy,asl_P26,yes,0.87,1.00,1.53
+asl_P26\you\v_298155207775465-YOU.npy,asl_P26,you,0.83,1.00,1.12
+asl_P27\drink\v_5600935739224888-DRINK.npy,asl_P27,drink,0.70,1.00,0.67
+asl_P27\eat\v_30148795754394175-EAT.npy,asl_P27,eat,0.87,1.00,0.73
+asl_P27\hello\v_5254351100197965-HELLO.npy,asl_P27,hello,0.87,1.00,1.94
+asl_P27\me\v_7227128162421703-ME.npy,asl_P27,me,0.87,1.00,1.85
+asl_P27\more\v_013724247293201763-MORE.npy,asl_P27,more,0.87,1.00,1.64
+asl_P27\no\v_9644130188424822-NO.npy,asl_P27,no,0.87,1.00,1.47
+asl_P27\nothing\v_13296834273169988-TIME.npy,asl_P27,nothing,0.50,1.00,2.53
+asl_P27\nothing\v_1533270978364749-SUCK.npy,asl_P27,nothing,0.33,1.00,2.38
+asl_P27\nothing\v_2045340064069754-FLASHLIGHT 3.npy,asl_P27,nothing,0.50,1.00,2.14
+asl_P27\nothing\v_3506722766712622-HURDLE-TRIP 2.npy,asl_P27,nothing,0.33,1.00,2.36
+asl_P27\nothing\v_36812306631162817-SOON.npy,asl_P27,nothing,0.50,1.00,1.28
+asl_P27\nothing\v_4718272651803548-SHOUT 2.npy,asl_P27,nothing,0.40,1.00,1.42
+asl_P27\nothing\v_49660638847914673-BAND AID.npy,asl_P27,nothing,0.47,1.00,2.43
+asl_P27\nothing\v_5704716266430077-CAT 3.npy,asl_P27,nothing,0.63,1.00,2.31
+asl_P27\nothing\v_5818898547025613-LESBIAN.npy,asl_P27,nothing,0.40,1.00,1.87
+asl_P27\nothing\v_6608792970613251-MAPLE.npy,asl_P27,nothing,0.33,1.00,2.14
+asl_P27\nothing\v_6860043591915148-HUNT.npy,asl_P27,nothing,0.47,1.00,2.63
+asl_P27\nothing\v_6904017055031177-EAR.npy,asl_P27,nothing,0.33,1.00,1.21
+asl_P27\nothing\v_8814951417833914-HEART.npy,asl_P27,nothing,0.47,1.00,2.83
+asl_P27\nothing\v_8900401095150423-LET ME_SEE.npy,asl_P27,nothing,0.47,1.00,1.34
+asl_P27\please\v_9960146118001314-PLEASE.npy,asl_P27,please,0.87,1.00,1.74
+asl_P27\sorry\v_29761682879368934-SORRY.npy,asl_P27,sorry,0.87,1.00,1.89
+asl_P27\thank_you\v_6528064521146906-THANK YOU.npy,asl_P27,thank_you,0.87,1.00,1.94
+asl_P27\yes\v_32941176670637984-YES.npy,asl_P27,yes,0.87,1.00,1.69
+asl_P27\you\v_3273120364218567-YOU.npy,asl_P27,you,0.80,1.00,1.21
+asl_P29\drink\v_9957580073891368-DRINK.npy,asl_P29,drink,0.73,1.00,0.90
+asl_P29\eat\v_7468673870660452-EAT.npy,asl_P29,eat,0.87,1.00,1.93
+asl_P29\eat\v_8267242257825924-EAT.npy,asl_P29,eat,0.73,1.00,0.74
+asl_P29\hello\v_1340650432799635-HELLO.npy,asl_P29,hello,0.73,1.00,1.15
+asl_P29\help\v_3557945550706938-HELP.npy,asl_P29,help,0.87,1.00,2.41
+asl_P29\help\v_9483688560737478-HELP.npy,asl_P29,help,0.87,1.00,1.56
+asl_P29\me\v_5706413352425115-ME.npy,asl_P29,me,0.80,1.00,2.27
+asl_P29\more\v_8116309886717166-MORE.npy,asl_P29,more,0.80,1.00,1.44
+asl_P29\no\v_9616432008129339-NO.npy,asl_P29,no,0.87,1.00,1.50
+asl_P29\nothing\v_39076359705056674-ROW.npy,asl_P29,nothing,0.37,1.00,2.55
+asl_P29\nothing\v_4496705079015899-DRAG 2.npy,asl_P29,nothing,0.27,1.00,4.00
+asl_P29\nothing\v_4881215692030547-GO AHEAD.npy,asl_P29,nothing,0.20,1.00,1.49
+asl_P29\nothing\v_5266961818876161-CURL.npy,asl_P29,nothing,0.37,1.00,1.97
+asl_P29\nothing\v_607326112718191-CARVE.npy,asl_P29,nothing,0.43,1.00,2.39
+asl_P29\nothing\v_6329129555094268-PREGNANT.npy,asl_P29,nothing,0.37,1.00,3.86
+asl_P29\nothing\v_8554969523173228-SURF.npy,asl_P29,nothing,0.47,1.00,1.63
+asl_P29\nothing\v_9531887279661677-OOH.npy,asl_P29,nothing,0.40,1.00,1.89
+asl_P29\please\v_8801721942460268-PLEASE.npy,asl_P29,please,0.93,1.00,2.19
+asl_P29\sorry\v_1636390875008531-SORRY.npy,asl_P29,sorry,0.80,1.00,1.64
+asl_P29\thank_you\v_5932207271660643-THANK YOU.npy,asl_P29,thank_you,0.93,1.00,1.20
+asl_P29\yes\v_15689453699180178-YES.npy,asl_P29,yes,0.80,1.00,1.27
+asl_P29\yes\v_9092689562509508-YES.npy,asl_P29,yes,0.80,1.00,1.58
+asl_P29\you\v_7807683495721192-YOU.npy,asl_P29,you,0.87,1.00,1.16
+asl_P30\drink\v_9757502559319415-DRINK.npy,asl_P30,drink,0.87,1.00,1.03
+asl_P30\eat\v_5739215722518052-EAT.npy,asl_P30,eat,0.87,1.00,0.60
+asl_P30\hello\v_7597723277213178-HELLO.npy,asl_P30,hello,0.57,1.00,2.79
+asl_P30\help\v_5574926687456125-HELP.npy,asl_P30,help,0.87,1.00,1.36
+asl_P30\me\v_0035172227152260316-ME.npy,asl_P30,me,0.20,1.00,1.47
+asl_P30\more\v_6684303463308252-MORE.npy,asl_P30,more,0.87,1.00,1.40
+asl_P30\nothing\v_06281762579140904-WORLD.npy,asl_P30,nothing,0.47,1.00,1.46
+asl_P30\nothing\v_37897831299319185-WRAP UP.npy,asl_P30,nothing,0.47,1.00,2.21
+asl_P30\nothing\v_3808492263674854-SAD.npy,asl_P30,nothing,0.40,1.00,2.22
+asl_P30\please\v_18053723532999788-PLEASE.npy,asl_P30,please,0.93,1.00,1.49
+asl_P30\sorry\v_9287154847825414-SORRY.npy,asl_P30,sorry,0.93,1.00,1.91
+asl_P30\you\v_7924736335453846-YOU.npy,asl_P30,you,0.53,1.00,2.40
+asl_P31\drink\v_03800598663017607-DRINK.npy,asl_P31,drink,0.73,1.00,0.81
+asl_P31\eat\v_6460191084812579-EAT.npy,asl_P31,eat,0.87,1.00,1.71
+asl_P31\hello\v_11225598264242453-HELLO.npy,asl_P31,hello,0.87,1.00,1.96
+asl_P31\help\v_1512241224851143-HELP.npy,asl_P31,help,0.87,1.00,2.37
+asl_P31\me\v_6366246076484883-ME.npy,asl_P31,me,0.83,1.00,2.15
+asl_P31\more\v_7213248453404937-MORE.npy,asl_P31,more,0.93,1.00,1.67
+asl_P31\no\v_01379619951634381-NO.npy,asl_P31,no,0.87,1.00,2.25
+asl_P31\nothing\v_20682926286555192-CONVINCE 2.npy,asl_P31,nothing,0.43,1.00,2.74
+asl_P31\nothing\v_24191632129876006-DENT.npy,asl_P31,nothing,0.53,1.00,3.86
+asl_P31\nothing\v_43509695146621663-HOT COMPETITION.npy,asl_P31,nothing,0.43,1.00,2.36
+asl_P31\nothing\v_7252087360861417-CLAP.npy,asl_P31,nothing,0.47,1.00,2.26
+asl_P31\nothing\v_9104035356326778-VISION.npy,asl_P31,nothing,0.97,1.00,2.55
+asl_P31\please\v_9117047483562963-PLEASE.npy,asl_P31,please,0.87,1.00,1.23
+asl_P31\sorry\v_675487631009581-SORRY.npy,asl_P31,sorry,0.93,1.00,1.83
+asl_P31\thank_you\v_274897834577152-THANK YOU.npy,asl_P31,thank_you,0.87,1.00,1.49
+asl_P31\yes\v_709429051156695-YES.npy,asl_P31,yes,0.87,1.00,1.73
+asl_P31\you\v_2775935043696396-YOU.npy,asl_P31,you,0.87,1.00,1.29
+asl_P33\drink\v_21577690984159714-DRINK.npy,asl_P33,drink,0.83,1.00,1.41
+asl_P33\eat\v_31477726769914227-EAT.npy,asl_P33,eat,0.47,1.00,0.99
+asl_P33\hello\v_8841964348021558-HELLO.npy,asl_P33,hello,0.40,1.00,4.90
+asl_P33\help\v_15046472702938374-HELP.npy,asl_P33,help,0.60,1.00,5.66
+asl_P33\me\v_8334054758517455-ME.npy,asl_P33,me,0.93,1.00,1.98
+asl_P33\more\v_7455948118093856-MORE.npy,asl_P33,more,0.83,1.00,2.10
+asl_P33\no\v_7932042062420475-NO.npy,asl_P33,no,0.93,1.00,2.34
+asl_P33\nothing\v_7290227249431431-YOUR.npy,asl_P33,nothing,0.30,1.00,2.40
+asl_P33\please\v_44272136216354463-PLEASE.npy,asl_P33,please,0.93,1.00,2.15
+asl_P33\sorry\v_7662883760067802-SORRY.npy,asl_P33,sorry,0.93,1.00,1.66
+asl_P33\thank_you\v_39425766670939555-THANK YOU.npy,asl_P33,thank_you,0.90,1.00,2.05
+asl_P33\yes\v_050364485120873326-YES.npy,asl_P33,yes,0.93,1.00,2.43
+asl_P33\you\v_9739021665350334-YOU.npy,asl_P33,you,0.47,1.00,2.35
+asl_P34\nothing\v_26813429351557705-RUIN.npy,asl_P34,nothing,0.47,1.00,2.07
+asl_P34\nothing\v_4849227001452834-PAIR.npy,asl_P34,nothing,0.43,1.00,2.45
+asl_P34\nothing\v_8067731577445159-BLUR.npy,asl_P34,nothing,0.47,1.00,2.33
+asl_P34\yes\v_16728596536749274-YES.npy,asl_P34,yes,0.87,1.00,1.97
+asl_P35\drink\v_21698877434119446-DRINK.npy,asl_P35,drink,0.83,1.00,1.02
+asl_P35\drink\v_7536887152060914-DRINK.npy,asl_P35,drink,0.80,1.00,2.65
+asl_P35\eat\v_13884914336494525-EAT.npy,asl_P35,eat,0.87,1.00,1.19
+asl_P35\eat\v_4524158338314277-EAT.npy,asl_P35,eat,0.83,1.00,1.10
+asl_P35\eat\v_7291224290785421-EAT.npy,asl_P35,eat,0.93,1.00,1.28
+asl_P35\hello\v_9203138462369036-HELLO.npy,asl_P35,hello,0.87,1.00,1.64
+asl_P35\help\v_5726113697968809-HELP.npy,asl_P35,help,0.87,1.00,1.73
+asl_P35\me\v_31080382328753453-ME.npy,asl_P35,me,0.87,1.00,2.38
+asl_P35\more\v_9421448198356972-MORE.npy,asl_P35,more,0.87,1.00,1.75
+asl_P35\no\v_8920807082520505-NO.npy,asl_P35,no,0.87,1.00,1.65
+asl_P35\nothing\v_2071216496638928-TOURNAMENT.npy,asl_P35,nothing,0.60,1.00,2.93
+asl_P35\nothing\v_3281453671447878-FRINGE.npy,asl_P35,nothing,0.67,1.00,4.01
+asl_P35\nothing\v_34367592457730645-FALL 1.npy,asl_P35,nothing,0.53,1.00,1.91
+asl_P35\nothing\v_5906557707329687-JACKET 4.npy,asl_P35,nothing,0.73,1.00,3.11
+asl_P35\nothing\v_620194375724064-CURTAIN.npy,asl_P35,nothing,0.63,1.00,3.96
+asl_P35\nothing\v_7113017609731125-UNDERWEAR.npy,asl_P35,nothing,0.57,1.00,3.12
+asl_P35\nothing\v_7495736886246047-POSITIVE.npy,asl_P35,nothing,0.50,1.00,2.43
+asl_P35\nothing\v_8638557093197439-CARROT.npy,asl_P35,nothing,0.43,1.00,1.65
+asl_P35\nothing\v_9646461176911314-WRISTWATCH.npy,asl_P35,nothing,0.73,1.00,1.58
+asl_P35\please\v_49277089703101806-PLEASE.npy,asl_P35,please,0.87,1.00,1.29
+asl_P35\please\v_8835822739071177-PLEASE.npy,asl_P35,please,0.73,1.00,1.42
+asl_P35\sorry\v_1812960858393966-SORRY.npy,asl_P35,sorry,0.77,1.00,3.72
+asl_P35\sorry\v_8284103400294454-SORRY.npy,asl_P35,sorry,0.87,1.00,1.62
+asl_P35\thank_you\v_6936836055005255-THANK YOU.npy,asl_P35,thank_you,0.83,1.00,1.33
+asl_P35\yes\v_029563612799205163-YES.npy,asl_P35,yes,0.87,1.00,2.93
+asl_P35\you\v_4615046990058205-YOU.npy,asl_P35,you,0.67,1.00,4.52
+asl_P36\me\v_6421087005073287-ME.npy,asl_P36,me,0.33,1.00,1.67
+asl_P36\more\v_8398312100057683-MORE.npy,asl_P36,more,0.87,1.00,1.48
+asl_P36\no\v_3919396171653571-NO.npy,asl_P36,no,0.87,1.00,1.34
+asl_P36\nothing\v_8639739394173287-CHASE.npy,asl_P36,nothing,0.47,1.00,2.38
+asl_P37\drink\v_8114625026876388-DRINK.npy,asl_P37,drink,0.83,1.00,1.78
+asl_P37\eat\v_3878260902223658-EAT.npy,asl_P37,eat,0.87,1.00,1.57
+asl_P37\eat\v_4589443576656864-EAT.npy,asl_P37,eat,0.80,1.00,1.84
+asl_P37\hello\v_8486809407942575-HELLO.npy,asl_P37,hello,0.87,1.00,1.65
+asl_P37\help\v_9437772948180145-HELP.npy,asl_P37,help,0.87,1.00,2.01
+asl_P37\me\v_6411588958209695-ME.npy,asl_P37,me,0.83,1.00,1.67
+asl_P37\more\v_7168321371853796-MORE.npy,asl_P37,more,0.87,1.00,1.23
+asl_P37\no\v_09714329486323847-NO.npy,asl_P37,no,0.80,1.00,1.62
+asl_P37\nothing\v_0980248040975249-LUCKY.npy,asl_P37,nothing,0.47,1.00,2.59
+asl_P37\nothing\v_9004554816227568-KITE.npy,asl_P37,nothing,0.53,1.00,3.21
+asl_P37\please\v_04515307711600891-PLEASE.npy,asl_P37,please,0.87,1.00,1.25
+asl_P37\sorry\v_8989337086309281-SORRY.npy,asl_P37,sorry,0.87,1.00,1.70
+asl_P37\thank_you\v_15769775934939156-THANK YOU.npy,asl_P37,thank_you,0.87,1.00,1.99
+asl_P37\yes\v_44146024789241256-YES.npy,asl_P37,yes,0.87,1.00,1.50
+asl_P37\yes\v_8699610978899361-YES.npy,asl_P37,yes,0.87,1.00,1.52
+asl_P37\you\v_08882787638193945-YOU.npy,asl_P37,you,0.80,1.00,1.74
+asl_P38\nothing\v_2619284696045212-8 HOUR.npy,asl_P38,nothing,0.43,1.00,1.92
+asl_P39\drink\v_7313509467149351-DRINK.npy,asl_P39,drink,0.83,1.00,1.81
+asl_P39\eat\v_009883456113471967-EAT.npy,asl_P39,eat,0.87,1.00,1.09
+asl_P39\hello\v_16493550450776628-HELLO.npy,asl_P39,hello,0.77,1.00,1.74
+asl_P39\help\v_44817736125778374-HELP.npy,asl_P39,help,0.93,1.00,1.66
+asl_P39\me\v_5724078705072562-ME.npy,asl_P39,me,0.87,1.00,1.21
+asl_P39\more\v_9000660794636397-MORE.npy,asl_P39,more,0.80,1.00,3.03
+asl_P39\no\v_4656606080155459-NO.npy,asl_P39,no,0.87,1.00,2.32
+asl_P39\nothing\v_09009204012744543-SENIOR CITIZEN.npy,asl_P39,nothing,0.33,1.00,1.30
+asl_P39\nothing\v_09712637355419629-SKUNK.npy,asl_P39,nothing,0.43,1.00,2.78
+asl_P39\nothing\v_11766539257349229-EARMUFFS.npy,asl_P39,nothing,0.40,1.00,2.74
+asl_P39\nothing\v_17352308874166678-INCH.npy,asl_P39,nothing,0.40,1.00,2.31
+asl_P39\nothing\v_2147323352858992-ALL OF_SUDDEN.npy,asl_P39,nothing,0.17,1.00,1.51
+asl_P39\nothing\v_2789530103121809-SPREAD 2.npy,asl_P39,nothing,0.33,1.00,2.53
+asl_P39\nothing\v_3730093805574348-NECKLACE 2.npy,asl_P39,nothing,0.43,1.00,3.11
+asl_P39\nothing\v_44002281926022224-CAT.npy,asl_P39,nothing,0.40,1.00,2.23
+asl_P39\nothing\v_766727689524277-GOATEE.npy,asl_P39,nothing,0.40,1.00,2.58
+asl_P39\nothing\v_9556317299455728-BUSINESS.npy,asl_P39,nothing,0.40,1.00,2.78
+asl_P39\please\v_6330094542104612-PLEASE.npy,asl_P39,please,0.93,1.00,1.58
+asl_P39\sorry\v_6387762756061144-SORRY.npy,asl_P39,sorry,0.93,1.00,1.49
+asl_P39\thank_you\v_16870669316247833-THANK YOU.npy,asl_P39,thank_you,0.93,1.00,2.25
+asl_P39\yes\v_26056519285644875-YES.npy,asl_P39,yes,0.83,1.00,2.21
+asl_P39\yes\v_42327270691916885-YES.npy,asl_P39,yes,0.93,1.00,2.31
+asl_P39\you\v_35038040842137197-YOU.npy,asl_P39,you,0.60,1.00,2.04
+asl_P4\eat\v_1529448369800237-EAT.npy,asl_P4,eat,0.90,1.00,2.05
+asl_P4\help\v_7616988400005291-HELP.npy,asl_P4,help,0.93,1.00,4.27
+asl_P4\me\v_4545746926162382-ME.npy,asl_P4,me,0.87,1.00,1.14
+asl_P4\more\v_9858229995286099-MORE.npy,asl_P4,more,0.87,1.00,1.81
+asl_P4\nothing\v_8188620605044963-GOVERNMENT.npy,asl_P4,nothing,0.27,1.00,1.96
+asl_P4\you\v_14637905185166056-YOU.npy,asl_P4,you,0.87,1.00,1.69
+asl_P40\drink\v_9841052916244253-DRINK.npy,asl_P40,drink,0.83,1.00,2.50
+asl_P40\eat\v_33555147348315106-EAT.npy,asl_P40,eat,0.93,1.00,2.18
+asl_P40\eat\v_5237431195885818-EAT.npy,asl_P40,eat,0.87,1.00,1.67
+asl_P40\hello\v_0022932153577568393-HELLO.npy,asl_P40,hello,0.93,1.00,3.87
+asl_P40\help\v_12979829347320937-HELP.npy,asl_P40,help,0.83,1.00,2.02
+asl_P40\more\v_8385294089384643-MORE.npy,asl_P40,more,0.90,1.00,3.19
+asl_P40\no\v_5082858473744953-NO.npy,asl_P40,no,0.80,1.00,1.92
+asl_P40\nothing\v_10458437135448317-MISUNDERSTAND.npy,asl_P40,nothing,0.47,1.00,2.05
+asl_P40\nothing\v_35728857036118145-SAFE.npy,asl_P40,nothing,0.47,1.00,3.51
+asl_P40\nothing\v_3611339319587963-SLIP 2.npy,asl_P40,nothing,1.00,1.00,2.77
+asl_P40\nothing\v_37868905596823166-BUILDING.npy,asl_P40,nothing,0.53,1.00,2.22
+asl_P40\nothing\v_39513854488946754-COMMITTEE.npy,asl_P40,nothing,0.43,1.00,3.60
+asl_P40\nothing\v_7297080813224865-PANCAKE.npy,asl_P40,nothing,0.43,1.00,2.93
+asl_P40\please\v_4782730717831809-PLEASE.npy,asl_P40,please,0.93,1.00,2.21
+asl_P40\sorry\v_7256673521593155-SORRY.npy,asl_P40,sorry,0.93,1.00,2.16
+asl_P40\thank_you\v_7535449770372906-THANK YOU.npy,asl_P40,thank_you,0.80,1.00,4.05
+asl_P40\yes\v_1555998439795525-YES.npy,asl_P40,yes,0.93,1.00,2.26
+asl_P40\you\v_7590157290604365-YOU.npy,asl_P40,you,0.90,1.00,2.07
+asl_P41\hello\v_25802117645943423-HELLO.npy,asl_P41,hello,0.87,1.00,2.49
+asl_P42\drink\v_9000152796377254-DRINK.npy,asl_P42,drink,0.90,0.97,1.57
+asl_P42\eat\v_4641646458517976-EAT.npy,asl_P42,eat,0.80,1.00,1.39
+asl_P42\eat\v_5882347360908131-EAT.npy,asl_P42,eat,0.80,1.00,0.71
+asl_P42\eat\v_7910128481289247-EAT.npy,asl_P42,eat,0.80,1.00,1.86
+asl_P42\hello\v_9441415075906014-HELLO.npy,asl_P42,hello,0.80,1.00,1.48
+asl_P42\help\v_23773456898680978-HELP.npy,asl_P42,help,0.33,1.00,2.23
+asl_P42\help\v_7816987530892228-HELP.npy,asl_P42,help,0.80,1.00,1.32
+asl_P42\me\v_08622704664772152-ME.npy,asl_P42,me,0.80,1.00,1.19
+asl_P42\me\v_1506254664622797-ME.npy,asl_P42,me,0.80,1.00,2.03
+asl_P42\more\v_35438732511009685-MORE.npy,asl_P42,more,0.87,1.00,1.23
+asl_P42\no\v_46074251080029494-NO.npy,asl_P42,no,0.87,1.00,1.88
+asl_P42\nothing\v_49024716294973913-END.npy,asl_P42,nothing,0.33,1.00,1.52
+asl_P42\nothing\v_5795543609282536-AND.npy,asl_P42,nothing,0.23,1.00,2.15
+asl_P42\nothing\v_5985388054074818-HOODIE 2.npy,asl_P42,nothing,0.43,1.00,1.71
+asl_P42\nothing\v_743259270195683-STUPID 2.npy,asl_P42,nothing,0.27,1.00,2.14
+asl_P42\nothing\v_7638553956954814-SIGNATURE.npy,asl_P42,nothing,0.27,1.00,2.59
+asl_P42\please\v_9697873113607589-PLEASE.npy,asl_P42,please,0.87,1.00,1.83
+asl_P42\sorry\v_6724466474942836-SORRY.npy,asl_P42,sorry,0.87,1.00,1.58
+asl_P42\thank_you\v_9701695309294336-THANK YOU.npy,asl_P42,thank_you,0.87,1.00,2.22
+asl_P42\you\v_39734251970462897-YOU.npy,asl_P42,you,0.47,1.00,1.45
+asl_P43\no\v_5372668319999747-NO.npy,asl_P43,no,0.87,1.00,1.47
+asl_P43\nothing\v_2947181639332648-ADDICT.npy,asl_P43,nothing,0.60,1.00,1.12
+asl_P43\nothing\v_30139252759341084-IMPROVE.npy,asl_P43,nothing,0.50,1.00,1.96
+asl_P43\nothing\v_8081668677951284-FLOAT 3.npy,asl_P43,nothing,0.63,1.00,4.11
+asl_P43\thank_you\v_014439537236845323-THANK YOU.npy,asl_P43,thank_you,0.87,1.00,1.65
+asl_P46\yes\v_9953610281521326-YES.npy,asl_P46,yes,0.53,1.00,2.52
+asl_P47\drink\v_9812515328553977-DRINK.npy,asl_P47,drink,0.87,1.00,2.04
+asl_P47\eat\v_25398273569443774-EAT.npy,asl_P47,eat,0.87,1.00,2.02
+asl_P47\hello\v_7027473793210652-HELLO.npy,asl_P47,hello,0.87,1.00,2.20
+asl_P47\hello\v_8364377695946923-HELLO.npy,asl_P47,hello,0.50,1.00,2.88
+asl_P47\help\v_9165653074606479-HELP.npy,asl_P47,help,0.93,1.00,2.74
+asl_P47\me\v_059398641585320267-ME.npy,asl_P47,me,0.87,1.00,2.55
+asl_P47\more\v_010465663034460171-MORE.npy,asl_P47,more,0.87,1.00,1.74
+asl_P47\no\v_5278795760893484-NO.npy,asl_P47,no,0.87,1.00,1.63
+asl_P47\nothing\v_20849214263760585-TRIPLE.npy,asl_P47,nothing,0.50,1.00,2.68
+asl_P47\nothing\v_21514303017771907-WILL GO.npy,asl_P47,nothing,0.30,1.00,3.57
+asl_P47\nothing\v_22465201840170024-MEAT.npy,asl_P47,nothing,0.53,1.00,2.68
+asl_P47\nothing\v_6407313965478347-OIL.npy,asl_P47,nothing,0.50,1.00,3.09
+asl_P47\nothing\v_6639083442686078-REMEMBER.npy,asl_P47,nothing,0.43,1.00,3.54
+asl_P47\nothing\v_8392684568979598-BASKETBALL 2.npy,asl_P47,nothing,0.40,1.00,2.61
+asl_P47\nothing\v_9959167387959582-THINK CHIN.npy,asl_P47,nothing,0.43,1.00,2.15
+asl_P47\please\v_6936039479099299-PLEASE.npy,asl_P47,please,0.87,1.00,2.49
+asl_P47\thank_you\v_08583141071601874-THANK YOU.npy,asl_P47,thank_you,0.87,1.00,3.78
+asl_P47\yes\v_41279108584600577-YES.npy,asl_P47,yes,0.87,1.00,1.90
+asl_P47\you\v_01653635897919692-YOU.npy,asl_P47,you,0.83,1.00,1.55
+asl_P48\drink\v_6863272868161578-DRINK.npy,asl_P48,drink,0.47,1.00,2.41
+asl_P48\eat\v_6239284754747361-EAT.npy,asl_P48,eat,0.87,1.00,1.81
+asl_P48\hello\v_5339916560192981-HELLO.npy,asl_P48,hello,0.87,1.00,3.23
+asl_P48\help\v_7353034835882497-HELP.npy,asl_P48,help,0.87,1.00,1.49
+asl_P48\help\v_9203747770494983-HELP.npy,asl_P48,help,0.87,1.00,2.43
+asl_P48\me\v_8941049731507169-ME.npy,asl_P48,me,0.87,1.00,1.86
+asl_P48\more\v_813443212118808-MORE.npy,asl_P48,more,0.87,1.00,2.56
+asl_P48\no\v_9542027365188674-NO.npy,asl_P48,no,0.87,1.00,2.48
+asl_P48\nothing\v_1933953495272207-SHOES.npy,asl_P48,nothing,0.33,1.00,1.58
+asl_P48\nothing\v_19492058400267154-EMPTY 2.npy,asl_P48,nothing,0.37,1.00,2.67
+asl_P48\nothing\v_2686466615750194-MY.npy,asl_P48,nothing,0.43,1.00,1.50
+asl_P48\nothing\v_3363592330044549-COLOR.npy,asl_P48,nothing,0.43,1.00,1.71
+asl_P48\nothing\v_526075310883509-SHAVE 3.npy,asl_P48,nothing,0.57,1.00,1.84
+asl_P48\nothing\v_8853358276752057-WHATEVER.npy,asl_P48,nothing,0.43,1.00,2.28
+asl_P48\nothing\v_916677108457502-EMPEROR.npy,asl_P48,nothing,0.27,1.00,0.43
+asl_P48\please\v_7315727436787696-PLEASE.npy,asl_P48,please,0.87,1.00,1.61
+asl_P48\sorry\v_9645970507449169-SORRY.npy,asl_P48,sorry,0.87,1.00,1.53
+asl_P48\thank_you\v_7057474129672285-THANK YOU.npy,asl_P48,thank_you,0.87,1.00,3.10
+asl_P48\yes\v_7442618628569746-YES.npy,asl_P48,yes,0.87,1.00,1.52
+asl_P48\you\v_2585581282288061-YOU.npy,asl_P48,you,0.80,1.00,3.04
+asl_P49\drink\v_4266956774131161-DRINK.npy,asl_P49,drink,0.73,1.00,0.90
+asl_P49\eat\v_550827298682977-EAT.npy,asl_P49,eat,0.90,1.00,0.54
+asl_P49\hello\v_3283413810240037-HELLO.npy,asl_P49,hello,0.87,1.00,3.54
+asl_P49\help\v_3000270038189985-HELP.npy,asl_P49,help,0.87,1.00,1.66
+asl_P49\me\v_5834482146577376-ME.npy,asl_P49,me,0.87,1.00,2.19
+asl_P49\more\v_7235081979386058-MORE.npy,asl_P49,more,0.73,1.00,0.98
+asl_P49\no\v_2732741727030885-NO.npy,asl_P49,no,0.87,1.00,1.86
+asl_P49\nothing\v_1491965494510772-MIND TURNED.npy,asl_P49,nothing,0.47,1.00,2.42
+asl_P49\nothing\v_4210803268875014-ELEVATOR 2.npy,asl_P49,nothing,0.53,1.00,1.99
+asl_P49\nothing\v_5496060928393556-MOVIE 2.npy,asl_P49,nothing,0.47,1.00,2.81
+asl_P49\nothing\v_6859744983592959-SCARCELY.npy,asl_P49,nothing,0.50,1.00,2.79
+asl_P49\nothing\v_8092475217643142-ITCH.npy,asl_P49,nothing,0.80,1.00,2.44
+asl_P49\nothing\v_8162164043331683-BREAK.npy,asl_P49,nothing,0.40,1.00,2.24
+asl_P49\nothing\v_830537237619974-BED 2.npy,asl_P49,nothing,0.50,1.00,3.18
+asl_P49\nothing\v_9761501879289767-ABOVE.npy,asl_P49,nothing,0.57,1.00,3.07
+asl_P49\nothing\v_978584740053164-WORD.npy,asl_P49,nothing,0.43,1.00,2.92
+asl_P49\nothing\v_979805558632346-SHOCKED.npy,asl_P49,nothing,0.50,1.00,2.90
+asl_P49\please\v_5042323343464843-PLEASE.npy,asl_P49,please,0.73,1.00,1.18
+asl_P49\sorry\v_7965960158855614-SORRY.npy,asl_P49,sorry,0.87,1.00,2.34
+asl_P49\thank_you\v_35156313213734314-THANK YOU.npy,asl_P49,thank_you,0.93,1.00,1.83
+asl_P49\yes\v_5327840336837257-YES.npy,asl_P49,yes,0.73,1.00,2.28
+asl_P49\you\v_6436088371555648-YOU.npy,asl_P49,you,0.73,1.00,1.48
+asl_P5\eat\v_744008724339543-EAT.npy,asl_P5,eat,0.87,1.00,1.02
+asl_P5\help\v_8534077485600235-HELP.npy,asl_P5,help,0.73,1.00,2.45
+asl_P5\me\v_4372505087382914-ME.npy,asl_P5,me,0.87,1.00,3.16
+asl_P5\nothing\v_9126410267051328-FIRETRUCK.npy,asl_P5,nothing,0.37,1.00,4.39
+asl_P50\drink\v_3150362992415996-DRINK.npy,asl_P50,drink,0.87,1.00,1.96
+asl_P50\eat\v_43234510854275543-EAT.npy,asl_P50,eat,0.83,1.00,1.31
+asl_P50\eat\v_6012215303497841-EAT.npy,asl_P50,eat,0.87,1.00,1.53
+asl_P50\hello\v_9008261925178431-HELLO.npy,asl_P50,hello,0.87,1.00,1.89
+asl_P50\me\v_7378759651365803-ME.npy,asl_P50,me,0.87,1.00,1.77
+asl_P50\more\v_48891811825038345-MORE.npy,asl_P50,more,0.87,1.00,1.63
+asl_P50\no\v_6137110171725737-NO.npy,asl_P50,no,0.87,1.00,1.92
+asl_P50\nothing\v_20350128604692963-DOWN.npy,asl_P50,nothing,0.43,1.00,3.08
+asl_P50\nothing\v_28178289250012867-DOCTOR.npy,asl_P50,nothing,0.47,1.00,2.69
+asl_P50\nothing\v_5245211280359048-COME.npy,asl_P50,nothing,0.13,1.00,2.25
+asl_P50\nothing\v_8396140519003783-SCISSORS.npy,asl_P50,nothing,0.40,1.00,2.98
+asl_P50\nothing\v_9265280757528023-BANANA 2.npy,asl_P50,nothing,0.53,1.00,2.27
+asl_P50\nothing\v_9693768690201114-ASSEMBLY.npy,asl_P50,nothing,0.43,1.00,2.49
+asl_P50\please\v_5305284657006966-PLEASE.npy,asl_P50,please,0.87,1.00,1.57
+asl_P50\sorry\v_5865603235099206-SORRY.npy,asl_P50,sorry,0.83,1.00,1.70
+asl_P50\thank_you\v_0912245735671211-THANK YOU.npy,asl_P50,thank_you,0.87,1.00,3.28
+asl_P50\yes\v_7199140986089654-YES.npy,asl_P50,yes,0.87,1.00,1.49
+asl_P50\you\v_15737752814991346-YOU.npy,asl_P50,you,0.87,1.00,1.70
+asl_P51\drink\v_6196253651803971-DRINK.npy,asl_P51,drink,0.87,1.00,2.95
+asl_P51\hello\v_081380748015633-HELLO.npy,asl_P51,hello,0.87,1.00,2.18
+asl_P51\more\v_7267227999834953-MORE.npy,asl_P51,more,0.87,1.00,2.08
+asl_P51\no\v_9979731168048327-NO.npy,asl_P51,no,0.87,1.00,2.12
+asl_P51\nothing\v_09262852546712663-CAMPING.npy,asl_P51,nothing,0.37,1.00,3.21
+asl_P51\nothing\v_12124239589693042-SLINGSHOT.npy,asl_P51,nothing,0.43,1.00,2.51
+asl_P51\nothing\v_379000063492819-HEADACHE.npy,asl_P51,nothing,0.40,1.00,3.34
+asl_P51\nothing\v_4105441882774439-PEEL 3.npy,asl_P51,nothing,0.47,1.00,3.22
+asl_P51\nothing\v_4124127656691705-KNIFE 2.npy,asl_P51,nothing,0.47,1.00,2.67
+asl_P51\nothing\v_8216608296506718-GIRL.npy,asl_P51,nothing,0.27,1.00,1.77
+asl_P51\please\v_6400788027798874-PLEASE.npy,asl_P51,please,0.87,1.00,2.28
+asl_P51\sorry\v_09933901999031058-SORRY.npy,asl_P51,sorry,0.87,1.00,2.24
+asl_P51\thank_you\v_6912280773625425-THANK YOU.npy,asl_P51,thank_you,0.83,1.00,1.91
+asl_P51\you\v_17987836792170242-YOU.npy,asl_P51,you,0.80,1.00,1.82
+asl_P52\drink\v_7985319657788752-seedDRINK.npy,asl_P52,drink,0.40,1.00,2.10
+asl_P52\eat\v_36220708618174635-seedEAT.npy,asl_P52,eat,0.87,1.00,2.27
+asl_P52\hello\v_180739946524912-seedHELLO.npy,asl_P52,hello,0.87,1.00,2.42
+asl_P52\help\v_09953879192572268-seedHELP.npy,asl_P52,help,0.37,1.00,2.48
+asl_P52\me\v_6882259554153813-seedME.npy,asl_P52,me,0.87,1.00,2.07
+asl_P52\more\v_7570971556194199-seedMORE.npy,asl_P52,more,0.87,1.00,1.98
+asl_P52\no\v_2688720555507844-seedNO.npy,asl_P52,no,0.87,1.00,3.35
+asl_P52\nothing\v_06392403152957393-seedFULL.npy,asl_P52,nothing,0.30,1.00,3.35
+asl_P52\nothing\v_5127564963606435-seedDROWN 2.npy,asl_P52,nothing,0.47,1.00,2.83
+asl_P52\nothing\v_8034243812407535-seedSAVE.npy,asl_P52,nothing,0.47,1.00,3.59
+asl_P52\nothing\v_8509786631486835-seedPICTURE.npy,asl_P52,nothing,0.20,1.00,2.84
+asl_P52\nothing\v_8711898420249944-seedCHINA.npy,asl_P52,nothing,0.10,1.00,1.94
+asl_P52\nothing\v_9239827837281467-seedSEEM.npy,asl_P52,nothing,0.37,1.00,3.72
+asl_P52\please\v_47017724784893633-seedPLEASE.npy,asl_P52,please,0.83,1.00,1.72
+asl_P52\sorry\v_9992716034642337-seedSORRY.npy,asl_P52,sorry,0.93,1.00,2.29
+asl_P52\thank_you\v_3790733585897841-seedTHANK YOU.npy,asl_P52,thank_you,0.90,1.00,1.68
+asl_P52\yes\v_6358167662084229-seedYES.npy,asl_P52,yes,0.87,1.00,3.00
+asl_P52\you\v_24903533651693976-seedYOU.npy,asl_P52,you,0.87,1.00,1.10
+asl_P6\drink\v_9563854183405713-DRINK.npy,asl_P6,drink,0.80,1.00,1.20
+asl_P6\eat\v_41461171624603455-EAT.npy,asl_P6,eat,0.87,1.00,0.99
+asl_P6\eat\v_5672396093022622-EAT.npy,asl_P6,eat,0.70,1.00,0.87
+asl_P6\eat\v_7640667133656183-EAT.npy,asl_P6,eat,0.87,1.00,1.10
+asl_P6\hello\v_9042145214602195-HELLO.npy,asl_P6,hello,0.83,1.00,2.34
+asl_P6\help\v_9702910950898831-HELP.npy,asl_P6,help,0.87,1.00,2.07
+asl_P6\me\v_5400816124395869-ME.npy,asl_P6,me,0.87,1.00,1.02
+asl_P6\more\v_6785155090626982-MORE.npy,asl_P6,more,0.83,1.00,2.42
+asl_P6\no\v_3247833356457248-NO.npy,asl_P6,no,0.87,1.00,2.08
+asl_P6\nothing\v_1125515202064582-COOPERATE.npy,asl_P6,nothing,0.53,1.00,2.28
+asl_P6\nothing\v_2251508961669051-TELL.npy,asl_P6,nothing,0.37,1.00,2.72
+asl_P6\nothing\v_3274740662062505-TRIANGLE.npy,asl_P6,nothing,0.53,0.97,3.78
+asl_P6\nothing\v_37406411404166384-SHARE.npy,asl_P6,nothing,0.43,1.00,1.98
+asl_P6\nothing\v_5056672219890395-STRUCTURE.npy,asl_P6,nothing,0.47,1.00,2.51
+asl_P6\nothing\v_5266882642199184-DECORATE 1.npy,asl_P6,nothing,0.57,1.00,3.25
+asl_P6\nothing\v_5796037501964504-MODEL 1.npy,asl_P6,nothing,0.80,1.00,1.96
+asl_P6\nothing\v_5902913706091137-ACCEPT.npy,asl_P6,nothing,0.43,1.00,2.01
+asl_P6\nothing\v_6762488178921731-COME HERE.npy,asl_P6,nothing,0.60,1.00,1.69
+asl_P6\nothing\v_7014946316095072-DRESSER.npy,asl_P6,nothing,0.50,1.00,3.24
+asl_P6\nothing\v_9465157955111876-BITE ON NECK.npy,asl_P6,nothing,0.40,1.00,1.39
+asl_P6\please\v_3584447878251358-PLEASE.npy,asl_P6,please,0.87,1.00,1.28
+asl_P6\sorry\v_5157432639091493-SORRY.npy,asl_P6,sorry,0.87,1.00,1.11
+asl_P6\sorry\v_5199425437483545-SORRY.npy,asl_P6,sorry,0.87,1.00,1.56
+asl_P6\thank_you\v_25130175957831113-THANK YOU.npy,asl_P6,thank_you,0.73,1.00,0.90
+asl_P6\yes\v_09905526235759088-YES.npy,asl_P6,yes,0.87,1.00,1.02
+asl_P6\you\v_9902995590504236-YOU.npy,asl_P6,you,0.80,1.00,0.83
+asl_P7\drink\v_9694895312894787-DRINK.npy,asl_P7,drink,0.80,1.00,0.92
+asl_P7\eat\v_3407129339550383-EAT.npy,asl_P7,eat,0.87,1.00,0.73
+asl_P7\hello\v_7613696736100914-HELLO.npy,asl_P7,hello,0.87,1.00,2.95
+asl_P7\more\v_19756865098292908-MORE.npy,asl_P7,more,0.97,1.00,1.89
+asl_P7\nothing\v_24846088751556095-MACHINE.npy,asl_P7,nothing,0.37,1.00,2.96
+asl_P7\nothing\v_3415186842855098-GARAGE.npy,asl_P7,nothing,1.00,1.00,2.79
+asl_P7\nothing\v_6827072101730485-TOAST.npy,asl_P7,nothing,1.00,1.00,2.56
+asl_P7\please\v_31545854783740124-PLEASE.npy,asl_P7,please,0.80,1.00,1.60
+asl_P7\sorry\v_62778761952392-SORRY.npy,asl_P7,sorry,0.87,1.00,2.11
+asl_P7\you\v_5547769757240029-YOU.npy,asl_P7,you,0.87,1.00,1.35
+asl_P8\nothing\v_9680722716555599-PENNY.npy,asl_P8,nothing,0.53,1.00,2.14
+asl_P9\drink\v_06473784191201326-DRINK.npy,asl_P9,drink,0.97,1.00,1.88
+asl_P9\drink\v_40358209943047574-DRINK.npy,asl_P9,drink,0.80,1.00,3.21
+asl_P9\eat\v_008533489727754251-EAT.npy,asl_P9,eat,0.83,1.00,2.17
+asl_P9\hello\v_5018242902938022-HELLO.npy,asl_P9,hello,0.77,1.00,1.59
+asl_P9\hello\v_7472491282176557-HELLO.npy,asl_P9,hello,0.93,1.00,2.79
+asl_P9\help\v_5043430847938863-HELP.npy,asl_P9,help,0.90,1.00,3.69
+asl_P9\me\v_11091344459201657-ME.npy,asl_P9,me,0.70,1.00,3.57
+asl_P9\more\v_15807643698153884-MORE.npy,asl_P9,more,0.93,1.00,1.72
+asl_P9\more\v_8473421461490096-MORE.npy,asl_P9,more,0.67,1.00,1.69
+asl_P9\no\v_5328649685588343-NO.npy,asl_P9,no,0.80,1.00,2.05
+asl_P9\nothing\v_021926783677899353-MAINSTREAM.npy,asl_P9,nothing,0.47,1.00,5.91
+asl_P9\nothing\v_14153376690561204-HOLIDAY.npy,asl_P9,nothing,0.53,1.00,3.98
+asl_P9\nothing\v_6845381451889703-FAVORITE.npy,asl_P9,nothing,0.30,1.00,1.49
+asl_P9\nothing\v_6924497718708669-MUMMY.npy,asl_P9,nothing,0.47,1.00,2.07
+asl_P9\nothing\v_7003517304960054-RULER.npy,asl_P9,nothing,0.43,1.00,2.77
+asl_P9\nothing\v_7719464164279604-DRUG.npy,asl_P9,nothing,0.43,1.00,2.97
+asl_P9\nothing\v_7921875128955373-CONDUCT 1.npy,asl_P9,nothing,0.43,1.00,3.81
+asl_P9\nothing\v_8849945862049327-FIGHT.npy,asl_P9,nothing,0.33,1.00,3.56
+asl_P9\please\v_583219774394824-PLEASE.npy,asl_P9,please,0.93,1.00,2.06
+asl_P9\please\v_8166852609962443-PLEASE.npy,asl_P9,please,0.93,1.00,3.25
+asl_P9\sorry\v_7585555932220547-SORRY.npy,asl_P9,sorry,0.93,1.00,1.77
+asl_P9\thank_you\v_6788237257016723-THANK YOU.npy,asl_P9,thank_you,0.87,1.00,1.91
+asl_P9\yes\v_7199652013477922-YES.npy,asl_P9,yes,0.93,1.00,2.70
+asl_P9\you\v_548210838440605-YOU.npy,asl_P9,you,0.80,1.00,2.68

@@ -1,0 +1,97 @@
+# =====================================================================
+#  Configuration du projet ASL Sign Recognition
+#  Tous les scripts lisent ce fichier (option --config pour en changer).
+# =====================================================================
+
+# Vocabulaire : l'ordre définit les indices de classes.
+# "nothing" = classe de rejet (repos, mains baissées, gestes parasites).
+signs:
+  - nothing
+  - hello
+  - thank_you
+  - please
+  - "yes"
+  - "no"
+  - help
+  - sorry
+  - eat
+  - drink
+  - more
+  - me
+  - you
+
+# Texte affiché pour chaque glose (gloss -> texte). "me" en début de phrase devient "I".
+display_text:
+  nothing: ""
+  hello: "hello"
+  thank_you: "thank you"
+  please: "please"
+  "yes": "yes"
+  "no": "no"
+  help: "help"
+  sorry: "sorry"
+  eat: "eat"
+  drink: "drink"
+  more: "more"
+  me: "me"
+  you: "you"
+
+data:
+  raw_dir: data/raw            # data/raw/<signeur>/<signe>/<id>.npy
+  videos_dir: data/videos      # data/videos/<signeur>/<signe>/<clip>.mp4 (optionnel)
+  test_videos_dir: data/test_videos
+  seq_len: 30                  # nb de frames par séquence (~1 s à 30 FPS)
+  sequences_per_sign: 40       # par signeur, pour la collecte webcam
+
+mediapipe:
+  models_dir: models/mediapipe
+  pose_model: lite             # lite | full | heavy
+  num_hands: 2
+  min_detection_confidence: 0.5
+  min_presence_confidence: 0.5
+  min_tracking_confidence: 0.5
+
+tracking:
+  smoothing: true              # filtre One Euro sur les landmarks
+  min_cutoff: 1.5              # plus petit = plus lisse (mais plus de latence)
+  beta: 0.3                    # plus grand = suit mieux les mouvements rapides
+  max_gap: 5                   # nb max de frames où l'on « tient » une main perdue
+
+features:
+  use_velocity: true
+
+training:
+  model: gru                   # mlp | lstm | gru | cnn1d | transformer
+  epochs: 100
+  batch_size: 32
+  lr: 0.001
+  weight_decay: 0.05           # régularisation (choisie par validation croisée)
+  hidden: 128
+  dropout: 0.5                 # régularisation (choisie par validation croisée)
+  label_smoothing: 0.1
+  patience: 15                 # early stopping (époques sans amélioration)
+  class_weights: true          # compense le déséquilibre des classes (ex. beaucoup de « nothing »)
+  seed: 42
+  split:
+    mode: signer_random        # random (stratifié) | signer (signeurs listés) | signer_random (signeurs tirés au hasard)
+    val: 0.15
+    test: 0.15
+    test_signers: []           # ex: ["salma"] avec mode: signer
+  augment:
+    enabled: true
+    rotation_deg: 15
+    jitter: 0.006
+    speed: [0.7, 1.3]
+    shift: 0.2                 # décalage temporel max (fraction de seq_len)
+    hand_dropout: 0.1
+    partial_negative: 0.15     # fenêtres « début/fin de signe » étiquetées nothing
+    mirror: 0.5                # signeurs gauchers (le dataset en contient)
+
+inference:
+  window: 30                   # doit valoir data.seq_len
+  predict_every: 2             # prédire 1 frame sur N (économie CPU)
+  smooth_window: 6             # moyenne des N dernières distributions de probas
+  conf_threshold: 0.70
+  min_stable: 4                # nb de prédictions consécutives identiques avant validation
+  cooldown_frames: 15          # frames ignorées après un mot validé
+  idle_no_hand_frames: 10      # sans main pendant N frames -> état REPOS

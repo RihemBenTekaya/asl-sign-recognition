@@ -1,0 +1,11 @@
+{
+  "model": "cnn1d",
+  "split": "test",
+  "n_samples": 105,
+  "accuracy": 0.8571428571428571,
+  "macro_f1": 0.8404657170786204,
+  "top3_accuracy": 0.9809523809523809,
+  "n_params": 233357,
+  "latency_ms": 1.0952579998411238,
+  "best_epoch": 42
+}

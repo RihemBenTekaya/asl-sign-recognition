@@ -1,0 +1,11 @@
+{
+  "model": "transformer",
+  "split": "test",
+  "n_samples": 105,
+  "accuracy": 0.9428571428571428,
+  "macro_f1": 0.9142048468246426,
+  "top3_accuracy": 1.0,
+  "n_params": 326925,
+  "latency_ms": 0.5974900000728667,
+  "best_epoch": 36
+}

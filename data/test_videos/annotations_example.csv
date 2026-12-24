@@ -1,0 +1,5 @@
+video,transcript,condition
+data/test_videos/t01.mp4,hello me help you,lumiere_normale
+data/test_videos/t02.mp4,thank_you please,contre_jour
+data/test_videos/t03.mp4,me eat more,fond_charge
+data/test_videos/t04.mp4,sorry you drink,distance_2m

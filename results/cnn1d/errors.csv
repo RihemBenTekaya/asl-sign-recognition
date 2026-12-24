@@ -1,0 +1,16 @@
+fichier,signeur,reel,predit,confiance
+asl_P14\nothing\v_3909797883572217-BAT 1.npy,asl_P14,nothing,sorry,0.296
+asl_P14\yes\v_38970444942928073-YES.npy,asl_P14,yes,you,0.308
+asl_P33\hello\v_8841964348021558-HELLO.npy,asl_P33,hello,nothing,0.225
+asl_P33\me\v_8334054758517455-ME.npy,asl_P33,me,sorry,0.694
+asl_P33\yes\v_050364485120873326-YES.npy,asl_P33,yes,no,0.179
+asl_P40\nothing\v_3611339319587963-SLIP 2.npy,asl_P40,nothing,no,0.227
+asl_P40\you\v_7590157290604365-YOU.npy,asl_P40,you,no,0.281
+asl_P6\nothing\v_5796037501964504-MODEL 1.npy,asl_P6,nothing,no,0.242
+asl_P6\nothing\v_6762488178921731-COME HERE.npy,asl_P6,nothing,eat,0.259
+asl_P6\nothing\v_7014946316095072-DRESSER.npy,asl_P6,nothing,help,0.485
+asl_P6\nothing\v_9465157955111876-BITE ON NECK.npy,asl_P6,nothing,eat,0.205
+asl_P6\yes\v_09905526235759088-YES.npy,asl_P6,yes,no,0.303
+asl_P9\hello\v_5018242902938022-HELLO.npy,asl_P9,hello,drink,0.290
+asl_P9\no\v_5328649685588343-NO.npy,asl_P9,no,yes,0.249
+asl_P9\nothing\v_6845381451889703-FAVORITE.npy,asl_P9,nothing,thank_you,0.311

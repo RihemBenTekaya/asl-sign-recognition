@@ -1,0 +1,11 @@
+fichier,signeur,reel,predit,confiance
+asl_P33\hello\v_8841964348021558-HELLO.npy,asl_P33,hello,nothing,0.655
+asl_P33\me\v_8334054758517455-ME.npy,asl_P33,me,sorry,0.864
+asl_P40\you\v_7590157290604365-YOU.npy,asl_P40,you,yes,0.723
+asl_P6\no\v_3247833356457248-NO.npy,asl_P6,no,drink,0.751
+asl_P6\nothing\v_9465157955111876-BITE ON NECK.npy,asl_P6,nothing,eat,0.687
+asl_P6\thank_you\v_25130175957831113-THANK YOU.npy,asl_P6,thank_you,eat,0.626
+asl_P9\drink\v_06473784191201326-DRINK.npy,asl_P9,drink,hello,0.837
+asl_P9\me\v_11091344459201657-ME.npy,asl_P9,me,nothing,0.621
+asl_P9\no\v_5328649685588343-NO.npy,asl_P9,no,yes,0.416
+asl_P9\nothing\v_6845381451889703-FAVORITE.npy,asl_P9,nothing,thank_you,0.652
