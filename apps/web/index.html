@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ASL Sign Recognition</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <span class="logo">ASL</span>
+    <div><h1>ASL Sign Recognition</h1><p>Reconnaissance de la langue des signes américaine</p></div>
+  </div>
+  <nav id="tabs">
+    <button data-tab="live" class="active">En direct</button>
+    <button data-tab="practice">Entraînement</button>
+    <button data-tab="video">Analyse vidéo</button>
+    <button data-tab="models">Modèles</button>
+  </nav>
+  <label class="model">Modèle <select id="model"></select></label>
+</header>
+
+<main>
+  <!-- En direct + entraînement partagent la caméra -->
+  <section id="cam-view" class="grid">
+    <div class="column">
+      <div class="stage card" id="stage">
+        <video id="video" autoplay muted playsinline></video>
+        <canvas id="overlay"></canvas>
+        <div class="placeholder" id="placeholder">
+          <p id="cam-message">Activez la caméra pour commencer</p>
+          <button class="primary" id="start">Démarrer la caméra</button>
+        </div>
+        <div class="hud">
+          <span class="pill" id="state">Caméra arrêtée</span>
+          <span class="pill" id="fps">– FPS</span>
+        </div>
+        <div class="toast" id="toast"></div>
+        <button class="stop" id="stop" hidden>Arrêter</button>
+      </div>
+
+      <div class="card sentence" id="sentence-card">
+        <div class="card-head">
+          <h2>Phrase reconnue</h2>
+          <div class="actions">
+            <button id="speak">Lire</button>
+            <button id="copy">Copier</button>
+            <button id="undo">Annuler</button>
+            <button id="clear">Effacer</button>
+          </div>
+        </div>
+        <p class="text" id="text">Faites un signe…</p>
+        <div class="chips" id="chips"></div>
+      </div>
+    </div>
+
+    <aside class="column">
+      <div class="card" id="practice-card" hidden>
+        <div class="card-head"><h2>Faites ce signe</h2><span class="score" id="score">0 réussi</span></div>
+        <p class="target" id="target">—</p>
+        <p class="muted" id="target-desc"></p>
+        <div class="progress"><i id="target-bar"></i></div>
+        <p class="feedback" id="feedback">Démarrez la caméra puis signez.</p>
+        <button id="skip">Passer ce signe →</button>
+      </div>
+
+      <div class="card">
+        <h2>Prédictions</h2>
+        <div id="bars"><p class="muted">En attente d'un signe.</p></div>
+      </div>
+
+      <div class="card">
+        <h2>Réglages</h2>
+        <label class="slider">Seuil de confiance <b id="thr-val"></b>
+          <input type="range" id="threshold" min="0.3" max="0.99" step="0.01"></label>
+        <label class="slider">Stabilité requise <b id="stable-val"></b>
+          <input type="range" id="stable" min="1" max="10" step="1"></label>
+        <label class="check"><input type="checkbox" id="skeleton" checked> Afficher les points suivis</label>
+        <label class="check"><input type="checkbox" id="autospeak"> Lire chaque mot à voix haute</label>
+      </div>
+    </aside>
+
+    <div class="card guide-card">
+      <h2>Guide des signes</h2>
+      <p class="muted" id="tip"></p>
+      <div class="guide" id="guide"></div>
+    </div>
+  </section>
+
+  <section id="video-view" class="column" hidden>
+    <form class="card upload" id="upload-form">
+      <label class="drop" id="drop">
+        <input type="file" id="file" accept=".mp4,.mov,.avi,.mkv,.webm" hidden>
+        <b id="file-name">Glissez une vidéo ici ou cliquez pour choisir</b>
+        <small>mp4, mov, avi, mkv, webm</small>
+      </label>
+      <div class="row">
+        <input type="text" id="reference" placeholder="Gloses attendues (optionnel) : hello me help you">
+        <button class="primary" id="analyze" disabled>Analyser</button>
+      </div>
+      <div class="progress" id="job-progress" hidden><i></i></div>
+      <p class="error" id="job-error"></p>
+    </form>
+
+    <div id="results" class="column" hidden>
+      <div class="stats" id="stats"></div>
+      <div class="split">
+        <div class="card"><h2>Vidéo</h2><video id="player" controls></video></div>
+        <div class="card">
+          <h2>Chronologie</h2>
+          <p class="text" id="result-text"></p>
+          <ol class="timeline" id="timeline"></ol>
+        </div>
+      </div>
+      <div class="card"><h2>Confiance au cours du temps</h2><div id="chart"></div></div>
+    </div>
+  </section>
+
+  <section id="models-view" class="column" hidden>
+    <div class="card">
+      <h2>Comparaison sur des signeurs jamais vus</h2>
+      <div id="comparison"></div>
+    </div>
+  </section>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>

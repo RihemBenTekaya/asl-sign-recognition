@@ -9,3 +9,7 @@ PyYAML>=6.0
 streamlit>=1.32           # interface web (apps/streamlit_app.py)
 pyttsx3>=2.90             # optionnel : synthèse vocale dans live_app
 pytest>=7.0
+fastapi>=0.110             # interface web en direct (apps/web_app.py)
+uvicorn>=0.29
+websockets>=12
+python-multipart>=0.0.9
