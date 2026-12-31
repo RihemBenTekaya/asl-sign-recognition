@@ -138,11 +138,15 @@ du binôme et testé sur l'autre.
 ### 4. Application
 
 ```bash
+python apps/web_app.py                                                        # interface web : http://127.0.0.1:8000
 python apps/live_app.py --checkpoint models/gru/best.pt                       # webcam
 python apps/live_app.py --checkpoint models/gru/best.pt --source test.mp4 --save out.mp4
 streamlit run apps/streamlit_app.py                                           # interface web (vidéo)
 ```
 
+- **web_app** est l'interface principale : webcam en direct dans le navigateur, mode entraînement
+  (un signe est demandé, l'application vérifie qu'il est bien fait), analyse d'une vidéo avec chronologie
+  et courbes de confiance, et comparaison des modèles.
 - **live_app** affiche les landmarks, l'état (repos, signe en cours, mot validé), le top 5 des
   probabilités, les gloses et le texte. Touches : `c` effacer, `u` annuler, `s` lire à voix haute,
   `h` afficher/masquer le **guide des signes**.
@@ -199,7 +203,7 @@ src/slr/
   visualization.py        dessin des landmarks, du panneau et du guide des signes
   sign_help.py            chargement du guide des signes
 scripts/                  collecte, dataset ASL Citizen, validation croisée, extraction de clips, contrôle qualité, comparaison, éval vidéos
-apps/                     live_app.py (OpenCV), streamlit_app.py (web)
+apps/                     web_app.py + web/ (interface web), live_app.py (OpenCV), streamlit_app.py
 tests/                    tests unitaires et de bout en bout (données synthétiques)
 docs/methodologie.md      justification des choix et plan de rapport
 ```
