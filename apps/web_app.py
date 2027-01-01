@@ -30,7 +30,7 @@ from fastapi.staticfiles import StaticFiles  # noqa: E402
 from slr.config import load_config  # noqa: E402
 from slr.inference import FrameResult, SignRecognizer  # noqa: E402
 from slr.landmarks import split_raw  # noqa: E402
-from slr.metrics import word_error_rate  # noqa: E402
+from slr.metrics import parse_glosses, word_error_rate  # noqa: E402
 from slr.pipeline import build_recognizer, run_on_video  # noqa: E402
 from slr.sign_help import load_guide  # noqa: E402
 
@@ -154,7 +154,7 @@ def analyze_job(job: dict, video: Path, model: Path, threshold: float, reference
                         "confidence": round(e.confidence, 2)} for e in run.events],
             "fps": round(run.fps_processing, 1),
             "hands": round(run.hand_detection_rate, 3),
-            "wer": round(word_error_rate(reference.lower().split(), run.glosses), 2) if reference.strip() else None,
+            "wer": round(word_error_rate(parse_glosses(reference, rec.signs), run.glosses), 2) if reference.strip() else None,
             "times": [round(float(t), 2) for t in run.times[::step]],
             "tracks": tracks,
         }

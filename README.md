@@ -15,6 +15,12 @@ caméra / vidéo ─► MediaPipe (mains + corps, mode tracking)
                ─► gloses ─► phrase en anglais ─► affichage + synthèse vocale
 ```
 
+## Livrables
+
+- **Rapport technique** : `docs/rapport.pdf`
+- **Démonstration** : en direct à la webcam lors de la soutenance — `python apps/web_app.py`, puis ouvrir http://127.0.0.1:8000
+- **Équipe** : Hiba Ibraham, Rihem Ben Tekaya
+
 ## Résultats
 
 Entraînement sur le dataset public [ASL Citizen](https://www.microsoft.com/en-us/research/project/asl-citizen/)
@@ -63,7 +69,7 @@ python -m venv .venv
 source .venv/bin/activate            # Windows : .venv\Scripts\activate
 pip install -r requirements.txt
 pip install -e .                      # optionnel (les scripts fonctionnent sans)
-pytest                                # 20 tests, sans caméra
+pytest                                # 22 tests, sans caméra
 ```
 
 Python 3.10 à 3.12 recommandé. Les modèles MediaPipe (`hand_landmarker.task`,
@@ -139,8 +145,8 @@ du binôme et testé sur l'autre.
 
 ```bash
 python apps/web_app.py                                                        # interface web : http://127.0.0.1:8000
-python apps/live_app.py --checkpoint models/gru/best.pt                       # webcam
-python apps/live_app.py --checkpoint models/gru/best.pt --source test.mp4 --save out.mp4
+python apps/live_app.py --checkpoint models/transformer/best.pt                       # webcam
+python apps/live_app.py --checkpoint models/transformer/best.pt --source test.mp4 --save out.mp4
 streamlit run apps/streamlit_app.py                                           # interface web (vidéo)
 ```
 
@@ -163,7 +169,7 @@ Filmez des phrases (ex. « HELLO ME HELP YOU ») dans `data/test_videos/` et ann
 `data/test_videos/annotations_example.csv`, puis lancez :
 
 ```bash
-python scripts/eval_videos.py --checkpoint models/gru/best.pt \
+python scripts/eval_videos.py --checkpoint models/transformer/best.pt \
        --annotations data/test_videos/annotations.csv --save-videos
 ```
 

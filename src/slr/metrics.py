@@ -1,6 +1,8 @@
 """Métriques de reconnaissance continue (séquences de mots)."""
 from __future__ import annotations
 
+import re
+
 
 def edit_operations(ref: list[str], hyp: list[str]) -> tuple[int, int, int]:
     """Nombre de (substitutions, suppressions, insertions) entre référence et hypothèse."""
@@ -25,6 +27,18 @@ def edit_operations(ref: list[str], hyp: list[str]) -> tuple[int, int, int]:
             d[i][j] = best
     _, s, dl, ins = d[n][m]
     return s, dl, ins
+
+
+def parse_glosses(text: str, signs: list[str]) -> list[str]:
+    """Texte saisi par l'utilisateur -> liste de gloses du vocabulaire.
+
+    Accepte les majuscules et les signes en plusieurs mots écrits avec des espaces
+    ou des tirets : « Thank you », « THANK-YOU » et « thank_you » donnent « thank_you ».
+    """
+    t = " ".join(re.sub(r"[^\w\s]|_", " ", text.lower()).split())  # ponctuation, tirets, _ -> espaces
+    for s in sorted((s for s in signs if "_" in s), key=len, reverse=True):
+        t = re.sub(rf"\b{re.escape(s.replace('_', ' '))}\b", s, t)
+    return t.split()
 
 
 def word_error_rate(ref: list[str], hyp: list[str]) -> float:

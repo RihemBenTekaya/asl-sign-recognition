@@ -89,6 +89,15 @@ def test_train_evaluate_and_stream(synthetic_project, tmp_path):
     assert rec.sentence.glosses == [cfg.signs[3], cfg.signs[5]], rec.sentence.glosses
 
 
+def test_parse_glosses():
+    from slr.metrics import parse_glosses
+
+    signs = ["nothing", "hello", "thank_you", "me", "you"]
+    assert parse_glosses("Hello, THANK-YOU  me", signs) == ["hello", "thank_you", "me"]
+    assert parse_glosses("thank you you", signs) == ["thank_you", "you"]
+    assert parse_glosses("thank_you", signs) == ["thank_you"]
+
+
 def test_wer():
     assert word_error_rate(["a", "b", "c"], ["a", "b", "c"]) == 0
     assert edit_operations(["a", "b", "c"], ["a", "x", "c", "d"]) == (1, 0, 1)

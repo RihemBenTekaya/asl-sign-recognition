@@ -19,7 +19,7 @@ import numpy as np  # noqa: E402
 import streamlit as st  # noqa: E402
 
 from slr.config import load_config  # noqa: E402
-from slr.metrics import word_error_rate  # noqa: E402
+from slr.metrics import parse_glosses, word_error_rate  # noqa: E402
 from slr.pipeline import build_recognizer, run_on_video  # noqa: E402
 from slr.sign_help import load_guide  # noqa: E402
 
@@ -34,7 +34,7 @@ if not ckpts:
 
 with st.sidebar:
     st.header("Modèle")
-    ckpt = st.selectbox("Checkpoint", ckpts, index=next((i for i, c in enumerate(ckpts) if "gru" in c), 0))
+    ckpt = st.selectbox("Checkpoint", ckpts, index=next((i for i, c in enumerate(ckpts) if "transformer" in c), 0))
     st.header("Décision")
     thr = st.slider("Seuil de confiance", 0.3, 0.99, float(cfg.inference.conf_threshold), 0.01)
     min_stable = st.slider("Prédictions stables requises", 1, 10, int(cfg.inference.min_stable))
@@ -78,7 +78,7 @@ if run:
     c2.metric("FPS de traitement", f"{run.fps_processing:.1f}")
     c3.metric("Mains détectées", f"{run.hand_detection_rate:.0%}")
     if reference.strip():
-        wer = word_error_rate(reference.split(), run.glosses)
+        wer = word_error_rate(parse_glosses(reference, signs), run.glosses)
         c4.metric("WER", f"{wer:.2f}")
 
     st.subheader("Transcription")

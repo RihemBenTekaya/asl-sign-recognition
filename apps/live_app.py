@@ -1,7 +1,7 @@
 """Application temps réel : webcam ou fichier vidéo -> texte.
 
-    python apps/live_app.py --checkpoint models/gru/best.pt               # webcam
-    python apps/live_app.py --checkpoint models/gru/best.pt --source video.mp4 --save out.mp4
+    python apps/live_app.py --checkpoint models/transformer/best.pt               # webcam
+    python apps/live_app.py --checkpoint models/transformer/best.pt --source video.mp4 --save out.mp4
 
 Touches : q quitter | c effacer la phrase | u annuler le dernier mot
           s lire la phrase à voix haute (pyttsx3) | h afficher/masquer le guide des signes
@@ -41,7 +41,7 @@ def speak(text: str) -> None:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--checkpoint", default="models/gru/best.pt")
+    ap.add_argument("--checkpoint", default="models/transformer/best.pt")
     ap.add_argument("--source", default="0", help="index webcam ou chemin vidéo")
     ap.add_argument("--save", default=None, help="enregistre la vidéo annotée (.mp4)")
     ap.add_argument("--no-mirror", action="store_true", help="ne pas afficher la webcam en miroir")
